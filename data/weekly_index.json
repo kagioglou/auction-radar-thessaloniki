@@ -1,6 +1,13 @@
 {
   "snapshots": [
     {
+      "week": "2026-W48",
+      "saved_at": "2026-11-30T03:26:31+02:00",
+      "total_records": 358,
+      "new_records": 7,
+      "file": "./data/weekly/2026-W48.json"
+    },
+    {
       "week": "2026-W47",
       "saved_at": "2026-11-23T04:47:29+02:00",
       "total_records": 351,
