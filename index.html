@@ -316,7 +316,7 @@
         <div class="field"><label for="aade-category">Κατηγορία</label><select id="aade-category"><option value="all">Όλες</option><option>Οχήματα κυκλοφορίας</option><option>Οχήματα / μηχανήματα</option><option>Διάλυση / ΟΤΚΖ</option><option>Πλωτά / εναέρια μέσα</option><option>Υλικά / λοιπά</option></select></div>
         <div class="field"><label for="aade-search">Τελωνείο / λέξη / αριθμός</label><input id="aade-search" type="search" placeholder="π.χ. Θεσσαλονίκης, 4238"></div>
         <div class="field"><label for="aade-change">Ενημέρωση</label><select id="aade-change"><option value="all">Όλες</option><option value="NEW">Νέες</option><option value="CHANGE">Αλλαγές</option></select></div>
-        <button id="aade-refresh" type="button">Ανανέωση λίστας</button>
+        <button id="aade-refresh" type="button">Ανανέωση λίστας</button> <button id="aade-csv" type="button">Εξαγωγή CSV (όλα)</button>
       </div>
       <div class="live-table-wrap2"><table class="live-table2"><thead><tr><th>Ενημέρωση</th><th>Ημερομηνία</th><th>Δημοπρασία / αρχή</th><th>Κατηγορία</th><th>Επίσημα έγγραφα</th></tr></thead><tbody id="aade-body"><tr><td colspan="5">Εκκρεμεί πρώτη ενημέρωση.</td></tr></tbody></table></div>
       <div class="live-note2" id="aade-count"></div>
@@ -440,7 +440,7 @@ function renderLive(){
    {name:'Delfi Properties',url:'https://delfiproperties.gr/en',note:'πωλήσεις / auctions'},
    {name:'ΑΑΔΕ',url:'https://www.aade.gr/exypiretisi-enimerosi/dimoprasies',note:'δημοπρασίες οχημάτων / υλικών'}
  ];
- $('source-links-row').innerHTML=links.map(x=>`<a class="source-link-pill" href="${esc(x.url)}" target="_blank" rel="noopener"><strong>${esc(x.name)}</strong> · ${esc(x.note)} ↗</a>`).join('');
+ $('source-links-row').innerHTML=links.map(x=>`<span class="source-link-pill"><button type="button" data-go="${esc(x.name)}" style="all:unset;cursor:pointer"><strong>${esc(x.name)}</strong> · ${esc(x.note)}</button> <a href="${esc(x.url)}" target="_blank" rel="noopener" title="Επίσημη σελίδα (νέα καρτέλα)" aria-label="Επίσημη σελίδα ${esc(x.name)}">↗</a></span>`).join('');
  const rows=filteredLive();
  const selected=$('live-source-filter').value;
  const sourceUrl={
@@ -652,5 +652,32 @@ setInterval(load,5*60*1000);
 })();
 </script>
 
+<script>
+document.addEventListener('click',e=>{
+  const go=e.target.closest('[data-go]');
+  if(go){
+    const name=go.dataset.go, aade=name==='ΑΑΔΕ';
+    document.querySelector(`.tab[data-panel="${aade?'aade-panel':'live-panel'}"]`).click();
+    if(!aade){
+      const s=document.getElementById('live-source-filter');
+      s.value={'eAuction.gr':'eAuction24','iAuction Marketplace':'iAuction','Delfi Properties':'Delfi'}[name]||name;
+      s.dispatchEvent(new Event('input',{bubbles:true}));s.dispatchEvent(new Event('change',{bubbles:true}));
+    }
+    document.querySelector('.tabs').scrollIntoView({behavior:'smooth'});
+  }
+  if(e.target.id==='aade-csv'){
+    fetch('data/current.json?t='+Date.now()).then(r=>r.json()).then(f=>{
+      const q=v=>'"'+String(v??'').replace(/^([=+\-@])/,"'$1").replace(/"/g,'""')+'"';
+      const rows=[['Ημερομηνία','Τίτλος','Κατηγορία','Έγγραφα']];
+      f.items.filter(r=>r.source==='AADE').forEach(r=>rows.push([r.auction_date,r.title,r.category,(r.documents||[]).map(d=>d.label+': '+d.url).join(' | ')]));
+      if(rows.length===1){alert('Δεν έχουν δημοσιευτεί ακόμη δεδομένα ΑΑΔΕ στην εφαρμογή.');return;}
+      const a=document.createElement('a');
+      a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(q).join(';')).join('\r\n')],{type:'text/csv'}));
+      a.download='aade.csv';a.click();
+    }).catch(()=>alert('Η εξαγωγή απέτυχε. Δοκίμασε ξανά.'));
+  }
+});
+</script>
+<style>.tabs{position:sticky;top:0;z-index:2000;background:var(--bg);padding:6px 0}</style>
 </body>
 </html>
