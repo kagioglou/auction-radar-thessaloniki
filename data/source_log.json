@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "at": "2026-12-16T14:45:07+02:00",
+      "source": "eAuction24",
+      "ok": true,
+      "count": 6,
+      "note": null
+    },
+    {
+      "at": "2026-12-16T14:45:07+02:00",
+      "source": "Prosperty",
+      "ok": true,
+      "count": 341,
+      "note": null
+    },
+    {
+      "at": "2026-12-16T14:45:07+02:00",
+      "source": "Delfi",
+      "ok": true,
+      "count": 18,
+      "note": "667 ακίνητα ελέγχθηκαν σε όλη την Ελλάδα, 18 στην περιοχή Θεσσαλονίκης"
+    },
+    {
+      "at": "2026-12-16T14:45:07+02:00",
+      "source": "AADE",
+      "ok": true,
+      "count": 198,
+      "note": "από αντίγραφο σελίδας ΑΑΔΕ της 16/12/2026 14:24 (η ΑΑΔΕ απαντά: 403 Client Error: Forbidden for url: https://www.aade.gr/exy)"
+    },
+    {
       "at": "2026-12-16T14:30:32+02:00",
       "source": "eAuction24",
       "ok": true,
