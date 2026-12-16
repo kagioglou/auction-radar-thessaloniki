@@ -242,7 +242,7 @@
     <div class="hero-top">
       <div>
         <h1>C&H Auction Radar</h1>
-        <div class="subtitle">LIVE eAuction.gr + iAuction Marketplace + Prosperty + Delfi Properties · Χάρτης · Απόδοση · Μεταπώληση · Νέα & αλλαγές</div>
+        <div class="subtitle">LIVE eAuction.gr + iAuction Marketplace + Prosperty + Delfi Properties + ΑΑΔΕ · Χάρτης · Απόδοση · Μεταπώληση · Νέα & αλλαγές</div>
       </div>
       <button class="download" id="download-workbook" type="button">Κατέβασε το Excel</button>
     </div>
@@ -257,7 +257,7 @@
   <main class="main">
     <section class="live-top">
       <div class="live-grid">
-        <div class="live-card2"><b id="live-active">—</b><span>Ενεργά από όλες τις πηγές</span></div>
+        <div class="live-card2"><b id="live-active">—</b><span>Ενεργά ακίνητα από όλες τις πηγές</span></div>
         <div class="live-card2"><b id="live-new">—</b><span>Νέα από τον τελευταίο έλεγχο</span></div>
         <div class="live-card2"><b id="live-changed">—</b><span>Αλλαγές τιμής / ημερομηνίας</span></div>
         <div class="live-card2"><b id="live-removed">—</b><span>Αφαιρέθηκαν</span></div>
@@ -265,11 +265,12 @@
       </div>
       <div id="source-status" class="status-row"></div>
       <div class="source-links-row" id="source-links-row" aria-label="Εξωτερικές πηγές"></div>
-      <div class="source-links-row" style="margin-top:-4px;margin-bottom:12px"><span class="status-chip2 ok"><strong>4 πηγές:</strong> eAuction.gr · iAuction Marketplace · Prosperty · Delfi Properties</span></div>
+      <div class="source-links-row" style="margin-top:-4px;margin-bottom:12px"><span class="status-chip2 ok"><strong>4 αυτόματες πηγές + 1 σύνδεσμος:</strong> eAuction24 · Prosperty · Delfi · ΑΑΔΕ | iAuction Marketplace (σύνδεσμος)</span></div>
     </section>
 
     <nav class="tabs" aria-label="Ενότητες">
       <button class="tab" data-panel="live-panel" aria-selected="true">LIVE αγορά</button>
+      <button class="tab" data-panel="aade-panel" aria-selected="false">ΑΑΔΕ · Δημοπρασίες</button>
       <button class="tab" data-panel="yield-panel" aria-selected="false">Απόδοση μίσθωσης</button>
       <button class="tab" data-panel="resale-panel" aria-selected="false">Μεταπώληση</button>
       <button class="tab" data-panel="weekly-panel" aria-selected="false">Εβδομαδιαίο αρχείο</button>
@@ -299,6 +300,27 @@
         </table>
       </div>
       <div class="live-note2">Σημείωση: η αυτόματη ενημέρωση γίνεται από το GitHub Action. Αν μια πηγή δώσει προσωρινά 403/σφάλμα, οι άλλες πηγές συνεχίζουν και το σφάλμα εμφανίζεται επάνω.</div>
+    </section>
+
+    <section class="panel" id="aade-panel">
+      <div class="panel-head"><div><h2>ΑΑΔΕ — Δημοπρασίες σε όλη την Ελλάδα</h2><p>Διακηρύξεις, ανακοινώσεις, κατάλογοι και φωτογραφίες. Αυτόματη ενημέρωση από το GitHub Action κάθε ώρα.</p></div><a class="source-link-pill" href="https://www.aade.gr/exypiretisi-enimerosi/dimoprasies" target="_blank" rel="noopener">Επίσημη πηγή ΑΑΔΕ ↗</a></div>
+      <div class="live-grid" style="grid-template-columns:repeat(auto-fit,minmax(145px,1fr))">
+        <div class="live-card2"><b id="aade-upcoming">—</b><span>Σήμερα / προσεχείς</span></div>
+        <div class="live-card2"><b id="aade-vehicles">—</b><span>Προσεχείς: οχήματα κυκλοφορίας</span></div>
+        <div class="live-card2"><b id="aade-new">—</b><span>Νέες / αλλαγές τελευταίου ελέγχου</span></div>
+        <div class="live-card2"><b id="aade-total">—</b><span>Καταχωρίσεις στο αρχείο</span></div>
+      </div>
+      <div id="aade-status" class="status-row" role="status">Εκκρεμεί πρώτη ενημέρωση ΑΑΔΕ.</div>
+      <div class="toolbar">
+        <div class="field"><label for="aade-date">Χρονικό φίλτρο</label><select id="aade-date"><option value="upcoming">Σήμερα / προσεχείς</option><option value="all">Όλο το αρχείο</option><option value="past">Παλαιότερες</option><option value="removed">Αφαιρέθηκαν από πηγή</option></select></div>
+        <div class="field"><label for="aade-category">Κατηγορία</label><select id="aade-category"><option value="all">Όλες</option><option>Οχήματα κυκλοφορίας</option><option>Οχήματα / μηχανήματα</option><option>Διάλυση / ΟΤΚΖ</option><option>Πλωτά / εναέρια μέσα</option><option>Υλικά / λοιπά</option></select></div>
+        <div class="field"><label for="aade-search">Τελωνείο / λέξη / αριθμός</label><input id="aade-search" type="search" placeholder="π.χ. Θεσσαλονίκης, 4238"></div>
+        <div class="field"><label for="aade-change">Ενημέρωση</label><select id="aade-change"><option value="all">Όλες</option><option value="NEW">Νέες</option><option value="CHANGE">Αλλαγές</option></select></div>
+        <button id="aade-refresh" type="button">Ανανέωση λίστας</button>
+      </div>
+      <div class="live-table-wrap2"><table class="live-table2"><thead><tr><th>Ενημέρωση</th><th>Ημερομηνία</th><th>Δημοπρασία / αρχή</th><th>Κατηγορία</th><th>Επίσημα έγγραφα</th></tr></thead><tbody id="aade-body"><tr><td colspan="5">Εκκρεμεί πρώτη ενημέρωση.</td></tr></tbody></table></div>
+      <div class="live-note2" id="aade-count"></div>
+      <p class="live-note2">Κάθε γραμμή είναι μια δημοσιευμένη διακήρυξη, όχι μεμονωμένο όχημα. Οι τιμές, τα στοιχεία και οι όροι βρίσκονται στα επίσημα έγγραφα. Η ημερομηνία προέρχεται από τον τίτλο της ΑΑΔΕ· ελέγξτε τυχόν αλλαγές / ματαιώσεις και την ώρα στη διακήρυξη. Η καρτέλα δεν συμμετέχει στους υπολογισμούς ακινήτων.</p>
     </section>
 
     <section class="panel" id="yield-panel">
@@ -394,28 +416,29 @@ function filteredLive(){
    'Delfi':'Delfi'
  };
  const internal=srcMap[src]||src;
- return (feed.items||[]).filter(r=>r.active!==false)
+ return (feed.items||[]).filter(r=>r.source!=='AADE' && r.active!==false)
    .filter(r=>src==='all'||r.source===internal)
    .filter(r=>seg==='all'||segmentOf(r)===seg)
    .filter(r=>liveStatus==='all'||String(r.status||'ACTIVE').toUpperCase()===liveStatus);
 }
 function renderLive(){
- const active=(feed.items||[]).filter(r=>r.active!==false);
+ const active=(feed.items||[]).filter(r=>r.source!=='AADE' && r.active!==false);
  $('live-active').textContent=active.length;
  $('live-new').textContent=active.filter(r=>String(r.status).toUpperCase()==='NEW').length;
  $('live-changed').textContent=active.filter(r=>String(r.status).toUpperCase()==='CHANGE').length;
- $('live-removed').textContent=(feed.items||[]).filter(r=>String(r.status).toUpperCase()==='REMOVED').length;
+ $('live-removed').textContent=(feed.items||[]).filter(r=>r.source!=='AADE' && String(r.status).toUpperCase()==='REMOVED').length;
  $('live-updated').textContent=feed.updated_at?new Date(feed.updated_at).toLocaleString('el-GR'):'—';
  const chips=[];
  for(const [name,s] of Object.entries(feed.sources||{})){
-   chips.push(`<span class="status-chip2 ${s.ok?'ok':'err'}"><strong>${esc(name)}</strong>: ${s.ok?'OK':'ERROR'} · ${num(s.count)}${s.error?' · '+esc(s.error):''}</span>`);
+   chips.push(`<span class="status-chip2 ${s.ok?'ok':'err'}"><strong>${esc(name==='AADE'?'ΑΑΔΕ':name)}</strong>: ${s.ok?'OK':'ERROR'} · ${num(s.count)}${s.error?' · '+esc(s.error):''}</span>`);
  }
  $('source-status').innerHTML=chips.join('')||'<span class="status-chip2">Δεν υπάρχουν στοιχεία πηγών.</span>';
  const links = [
    {name:'eAuction.gr',url:'https://www.eauction.gr/',note:'πλειστηριασμοί'},
    {name:'iAuction Marketplace',url:'https://marketplace.iauction.gr/el/all/all/auction/?sort_by=weight.desc&zoom=7&page=1',note:'marketplace'},
    {name:'Prosperty',url:'https://theprosperty.com/pwliseis-katoikiwn/',note:'πωλήσεις κατοικιών'},
-   {name:'Delfi Properties',url:'https://delfiproperties.gr/en',note:'πωλήσεις / auctions'}
+   {name:'Delfi Properties',url:'https://delfiproperties.gr/en',note:'πωλήσεις / auctions'},
+   {name:'ΑΑΔΕ',url:'https://www.aade.gr/exypiretisi-enimerosi/dimoprasies',note:'δημοπρασίες οχημάτων / υλικών'}
  ];
  $('source-links-row').innerHTML=links.map(x=>`<a class="source-link-pill" href="${esc(x.url)}" target="_blank" rel="noopener"><strong>${esc(x.name)}</strong> · ${esc(x.note)} ↗</a>`).join('');
  const rows=filteredLive();
@@ -430,6 +453,25 @@ function renderLive(){
    ? `<tr><td colspan="9">Δεν υπάρχουν ακόμη εξαγμένες LIVE εγγραφές από αυτή την πηγή. <a href="${sourceUrl}" target="_blank" rel="noopener">Άνοιγμα πηγής ↗</a></td></tr>`
    : '<tr><td colspan="9">Δεν υπάρχουν εγγραφές για τα φίλτρα.</td></tr>';
  $('live-table-body').innerHTML=rows.map(r=>`<tr><td>${statusBadge(r.status)}</td><td>${sourceBadge(r.source)}</td><td><strong>${esc(r.title||'Ακίνητο')}</strong><div class="muted">${esc((r.flags||[]).join(' · '))}</div></td><td>${esc(r.address||'—')}</td><td>${esc(r.auction_date||'—')}</td><td>${num(r.sqm)}</td><td><strong>${money(r.price)}</strong></td><td>${psm(r)?money(psm(r)):'—'}</td><td>${link(r)}</td></tr>`).join('')||emptyHtml;
+}
+function renderAade(){
+ const all=(feed.items||[]).filter(r=>r.source==='AADE');
+ const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Athens',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ const upcoming=r=>r.active!==false && r.auction_date>=today;
+ $('aade-upcoming').textContent=all.filter(upcoming).length;
+ $('aade-vehicles').textContent=all.filter(r=>upcoming(r)&&r.category==='Οχήματα κυκλοφορίας').length;
+ $('aade-new').textContent=all.filter(r=>r.active!==false&&['NEW','CHANGE'].includes(r.status)).length;
+ $('aade-total').textContent=all.length;
+ const meta=feed.sources?.AADE;
+ $('aade-status').innerHTML=meta?`<span class="status-chip2 ${meta.ok?'ok':'err'}">${meta.ok?'Τελευταίος έλεγχος ΑΑΔΕ: OK':'Αποτυχία τελευταίου ελέγχου ΑΑΔΕ — εμφανίζεται το τελευταίο διαθέσιμο αρχείο'} · ${esc(meta.checked_at?new Date(meta.checked_at).toLocaleString('el-GR'):'—')}${meta.error?' · '+esc(meta.error):''}</span>`:'<span class="status-chip2">Εκκρεμεί η πρώτη εκτέλεση του ενημερωμένου GitHub Action.</span>';
+ const date=$('aade-date').value, cat=$('aade-category').value, query=norm($('aade-search').value), change=$('aade-change').value;
+ const rows=all.filter(r=>date==='all'||(date==='upcoming'&&upcoming(r))||(date==='past'&&r.auction_date<today)||(date==='removed'&&r.active===false))
+   .filter(r=>cat==='all'||r.category===cat).filter(r=>change==='all'||r.status===change)
+   .filter(r=>!query||norm([r.title,r.category,r.description].join(' ')).includes(query))
+   .sort((a,b)=>date==='upcoming'?String(a.auction_date).localeCompare(String(b.auction_date)):String(b.auction_date).localeCompare(String(a.auction_date)));
+ function docs(r){return (r.documents||[]).filter(d=>/^https?:\/\/(www\.)?aade\.gr\//i.test(d.url||'')).map(d=>`<div><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label)} ↗</a></div>`).join('')||'—';}
+ $('aade-body').innerHTML=rows.map(r=>`<tr><td>${r.status==='REMOVED'?statusBadge('REMOVED'):['NEW','CHANGE'].includes(r.status)?statusBadge(r.status):'<span class="source-badge status-active">ΚΑΤΑΧΩΡΙΣΗ</span>'}</td><td>${esc((r.auction_date||'').split('-').reverse().join('/')||'—')}</td><td><strong>${esc(r.title)}</strong><div class="muted">${esc(r.description||'')}</div></td><td>${esc(r.category||'—')}</td><td>${docs(r)}</td></tr>`).join('')||'<tr><td colspan="5">Δεν υπάρχουν δημοπρασίες για τα φίλτρα ή δεν έχει ολοκληρωθεί η πρώτη ενημέρωση. Ελέγξτε την επίσημη πηγή.</td></tr>';
+ $('aade-count').textContent=`Εμφανίζονται ${rows.length} από ${all.length} καταχωρίσεις.`;
 }
 function renderWeekly(){
  $('weekly-body').innerHTML=(weekly.snapshots||[]).map(w=>`<tr><td><strong>${esc(w.week)}</strong></td><td>${w.saved_at?new Date(w.saved_at).toLocaleString('el-GR'):'—'}</td><td>${num(w.total_records)}</td><td>${num(w.new_records)}</td><td><a href="${esc(w.file)}" target="_blank">JSON ↗</a></td></tr>`).join('')||'<tr><td colspan="5">Δεν υπάρχει ακόμη snapshot.</td></tr>';
@@ -449,7 +491,7 @@ function legacyMatch(l, r){
 }
 function mergedRows(){
  const out=legacyRows.map(r=>({...r,source:'eAuction24',title:r.type,address:r.address,sqm:r.area,price:r.price,url:r.auctionUrl,key:'legacy:'+r.code}));
- const live=feed.items||[];
+ const live=(feed.items||[]).filter(r=>r.source!=='AADE');
  for(const r of live){
    const match=legacyRows.find(l=>legacyMatch(l,r));
    if(match){
@@ -569,8 +611,8 @@ async function load(){
     fetch('./data/current.json'+bust,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('current.json '+r.status);return r.json()}),
     fetch('./data/weekly_index.json'+bust,{cache:'no-store'}).then(r=>r.ok?r.json():({snapshots:[]}))
   ]);
-  feed=f; weekly=w; renderLive(); renderWeekly();
-  $('stat-total').textContent=(feed.items||[]).filter(r=>r.active!==false).length;
+  feed=f; weekly=w; renderLive(); renderAade(); renderWeekly();
+  $('stat-total').textContent=(feed.items||[]).filter(r=>r.source!=='AADE' && r.active!==false).length;
   $('stat-eligible').textContent=legacy.summary.yieldEligible??legacyRows.filter(r=>r.yieldEligible).length;
   $('stat-yield').textContent=legacy.summary.yieldTop??legacyRows.filter(r=>r.netYield>=.06).length;
   $('stat-resale').textContent=legacy.summary.resaleTop??legacyRows.filter(r=>r.resaleMargin>=.30).length;
@@ -590,6 +632,9 @@ $('live-source-filter').addEventListener('change',renderLive);
 $('live-segment-filter').addEventListener('change',renderLive);
 document.querySelectorAll('[data-live-status]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-live-status]').forEach(x=>x.classList.toggle('active',x===b));liveStatus=b.dataset.liveStatus;renderLive();}));
 $('live-refresh').addEventListener('click',load);
+$('aade-refresh').addEventListener('click',load);
+['aade-date','aade-category','aade-change'].forEach(id=>$(id).addEventListener('change',renderAade));
+$('aade-search').addEventListener('input',renderAade);
 $('yield-filter').addEventListener('change',()=>renderMap('yield'));
 $('resale-filter').addEventListener('change',()=>renderMap('resale'));
 document.querySelectorAll('[data-map]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.map;if(maps[k]){const rows=visibleRows(k).map(r=>coordsFor(r));if(rows.length)maps[k].map.fitBounds(rows,{padding:[20,20],maxZoom:13});}}));
@@ -602,7 +647,7 @@ $('download-workbook').addEventListener('click',()=>{
  const url=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=url; a.download='Auction_Yield_Radar_CandH.xlsx'; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1500);
 });
 renderRanks();
-setupMap('yield'); setupMap('resale'); load();
+if(typeof L!=='undefined'){setupMap('yield'); setupMap('resale');} load();
 setInterval(load,5*60*1000);
 })();
 </script>
