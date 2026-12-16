@@ -623,7 +623,13 @@ def scrape_delfi(session: requests.Session) -> list[dict]:
                     node = node.parent
                 card_text = clean_text(card.get_text(" ", strip=True))
                 fields = delfi_card_fields(card_text)
-                if not relevant_delfi(fields["location"] or card_text):
+                # Delfi locations name the regional unit ("Neapoli, Thessaloniki West"),
+                # so match on it; short area names alone also occur elsewhere
+                # (Panorama in Attica, Arkalochori in Crete, Loutra Thermis in Lesvos).
+                if fields["location"]:
+                    if not re.search(r"thessaloniki|θεσσαλονίκ|θεσσαλονικ", fields["location"], re.I):
+                        continue
+                elif not relevant_delfi(card_text):
                     continue
                 price = delfi_price_from_text(card_text)
                 sqm = sqm_from_text(card_text)

@@ -46,6 +46,11 @@ class DelfiTest(unittest.TestCase):
         self.assertEqual(item["transaction"], "Auction")
         self.assertIn("Kalamaria", item["title"])
 
+    def test_same_area_name_elsewhere_is_excluded(self):
+        page = DELFI_PAGE.replace("Kalamaria, Thessaloniki", "Panorama, Pallini, East Attica")
+        with mock.patch.object(scraper, "get", return_value=page), mock.patch.object(scraper, "DELFI_DELAY", 0):
+            self.assertEqual(scraper.scrape_delfi(None), [])
+
     def test_no_thessaloniki_listing_is_not_an_error(self):
         page = DELFI_PAGE.split('<a href="https://delfiproperties.gr/en/property/dp-gr09999')[0] + "</main>"
         with mock.patch.object(scraper, "get", return_value=page), mock.patch.object(scraper, "DELFI_DELAY", 0):
