@@ -787,8 +787,21 @@ def parse_aade(html: str) -> list[dict]:
     return sorted(records.values(), key=lambda r: (r["auction_date"], r["title"]), reverse=True)
 
 
+AADE_NOTE: list[str] = []
+
+
 def scrape_aade(session: requests.Session) -> list[dict]:
-    return parse_aade(get(session, AADE_URL))
+    """Live page first; if AADE blocks the runner, use a browser-saved copy."""
+    AADE_NOTE.clear()
+    try:
+        return parse_aade(get(session, AADE_URL))
+    except Exception as exc:
+        manual = DATA / "aade_manual.html"
+        if not manual.exists():
+            raise
+        records = parse_aade(manual.read_text(encoding="utf-8", errors="replace"))
+        AADE_NOTE.append(f"από χειροκίνητο αντίγραφο (live: {str(exc)[:80]})")
+        return records
 
 
 def load_json(path: Path, default):
@@ -948,6 +961,8 @@ def main() -> int:
             results[name] = items
             source_ok[name] = True
             source_meta[name] = {"ok":True,"count":len(items),"checked_at":now,"error":None}
+            if name == "AADE" and AADE_NOTE:
+                source_meta[name]["error"] = AADE_NOTE[0]
             print(f"{name}: {len(items)}")
         except Exception as exc:
             results[name] = []
