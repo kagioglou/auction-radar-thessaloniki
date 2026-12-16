@@ -264,6 +264,15 @@
         <div class="live-card2"><b id="live-updated">—</b><span>Τελευταία ενημέρωση</span></div>
       </div>
       <div id="source-status" class="status-row"></div>
+      <div id="refresh-banner" class="status-row" role="status"></div>
+      <details id="refresh-settings" style="margin:4px 0 10px;font-size:12px"><summary style="cursor:pointer;color:var(--muted)">⚙ Αυτόματη ανανέωση πηγών σε αυτόν τον browser</summary>
+        <div style="padding:8px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <span id="refresh-state" class="muted"></span>
+          <input id="refresh-token" type="password" autocomplete="off" placeholder="κλειδί GitHub (github_pat_…)" style="min-width:260px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--panel);color:var(--ink)">
+          <button type="button" id="refresh-token-save">Αποθήκευση</button> <button type="button" id="refresh-token-clear">Αφαίρεση</button>
+        </div>
+        <div class="muted">Με αποθηκευμένο κλειδί (δικαιώματα Actions: Read and write), κάθε άνοιγμα ή ανανέωση της σελίδας ξεκινά νέα συλλογή από όλες τις πηγές, αν τα δεδομένα είναι παλαιότερα από 15 λεπτά. Η συλλογή διαρκεί 3–4 λεπτά και η σελίδα ενημερώνεται μόνη της. Το κλειδί μένει μόνο σε αυτόν τον browser.</div>
+      </details>
       <div class="source-links-row" id="source-links-row" aria-label="Εξωτερικές πηγές"></div>
       <div class="source-links-row" style="margin-top:-4px;margin-bottom:12px"><span class="status-chip2 ok"><strong>4 αυτόματες πηγές + 1 σύνδεσμος:</strong> eAuction24 · Prosperty · Delfi · ΑΑΔΕ | iAuction Marketplace (σύνδεσμος)</span></div>
     </section>
@@ -695,7 +704,45 @@ $('ch-body').addEventListener('click',e=>{const tr=e.target.closest('tr[data-key
 $('ch-csv').addEventListener('click',()=>engine&&engine.exportCSV());
 $('ch-backup').addEventListener('click',()=>engine&&engine.exportJSON());
 
-async function load(){
+// Auto refresh: GitHub Pages is static, so fresh data come from the
+// "Update Auction Radar" workflow. With a token saved in this browser,
+// opening the page starts that workflow when the data are older than 15 minutes.
+const GH={repo:'kagioglou/auction-radar-thessaloniki',workflow:'update-auction-radar.yml',tokenKey:'auctionRadar.ghToken',lastKey:'auctionRadar.lastDispatch'};
+const STALE_MIN=15, COOLDOWN_MIN=6;
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(_){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(_){}},del:k=>{try{localStorage.removeItem(k)}catch(_){}}};
+let refreshWatch=null;
+function banner(html,cls=''){ $('refresh-banner').innerHTML=html?`<span class="status-chip2 ${cls}">${html}</span>`:''; }
+function refreshState(){ $('refresh-state').textContent=ls.get(GH.tokenKey)?'Ενεργή: υπάρχει αποθηκευμένο κλειδί.':'Ανενεργή: δεν υπάρχει κλειδί.'; }
+async function dispatchUpdate(force){
+ const token=ls.get(GH.tokenKey); if(!token) return false;
+ const ageMin=feed.updated_at?(Date.now()-new Date(feed.updated_at))/60000:Infinity;
+ const last=Number(ls.get(GH.lastKey)||0);
+ if(!force && ageMin<STALE_MIN) return false;
+ if((Date.now()-last)/60000<COOLDOWN_MIN){ watchForUpdate(); return true; }
+ try{
+  const r=await fetch(`https://api.github.com/repos/${GH.repo}/actions/workflows/${GH.workflow}/dispatches`,{method:'POST',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:JSON.stringify({ref:'main'})});
+  if(r.status===204){ ls.set(GH.lastKey,String(Date.now())); watchForUpdate(); return true; }
+  banner(r.status===401||r.status===403||r.status===404?'Το κλειδί αυτόματης ανανέωσης δεν έχει δικαίωμα «Actions: Read and write» ή έχει λήξει.':'Η αυτόματη ανανέωση δεν ξεκίνησε ('+r.status+').','err');
+ }catch(e){ banner('Η αυτόματη ανανέωση δεν ξεκίνησε: '+esc(e.message),'err'); }
+ return false;
+}
+function watchForUpdate(){
+ if(refreshWatch) return;
+ const before=feed.updated_at, started=Date.now();
+ banner('⟳ Γίνεται συλλογή από όλες τις πηγές (3–4 λεπτά). Η σελίδα θα ενημερωθεί μόνη της.','stale');
+ refreshWatch=setInterval(async()=>{
+  try{
+   const f=await fetch('./data/current.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json());
+   if(f.updated_at && f.updated_at!==before){ clearInterval(refreshWatch); refreshWatch=null; ls.del(GH.lastKey); await load(true); banner('✓ Ενημερώθηκε: '+esc(when(f.updated_at)),'ok'); setTimeout(()=>banner(''),15000); return; }
+  }catch(_){}
+  if(Date.now()-started>9*60000){ clearInterval(refreshWatch); refreshWatch=null; banner('Η συλλογή αργεί. Δείτε την κατάσταση πηγών· θα ξαναδοκιμάσει στο επόμενο άνοιγμα.','err'); }
+ },20000);
+}
+$('refresh-token-save').addEventListener('click',()=>{const v=$('refresh-token').value.trim(); if(!/^(github_pat_|ghp_)/.test(v)){alert('Αυτό δεν μοιάζει με κλειδί GitHub.');return;} ls.set(GH.tokenKey,v); $('refresh-token').value=''; refreshState(); dispatchUpdate(true);});
+$('refresh-token-clear').addEventListener('click',()=>{ls.del(GH.tokenKey); refreshState();});
+refreshState();
+
+async function load(fromWatch){
  try{
   const bust='?v='+Date.now();
   const [f,w,lg]=await Promise.all([
@@ -704,6 +751,7 @@ async function load(){
      fetch('./data/source_log.json'+bust,{cache:'no-store'}).then(r=>r.ok?r.json():({entries:[]})).catch(()=>({entries:[]}))
    ]);
    feed=f; weekly=w; sourceLog=lg; renderLive(); renderAade(); renderWeekly(); renderLog(); ingestRanking(); renderRanking();
+   if(!fromWatch && !refreshWatch) dispatchUpdate(false);
   $('stat-total').textContent=(feed.items||[]).filter(r=>r.source!=='AADE' && r.active!==false).length;
   $('stat-eligible').textContent=legacy.summary.yieldEligible??legacyRows.filter(r=>r.yieldEligible).length;
   $('stat-yield').textContent=legacy.summary.yieldTop??legacyRows.filter(r=>r.netYield>=.06).length;
@@ -742,7 +790,7 @@ $('live-csv').addEventListener('click',()=>{
   ...rows.map(r=>[r.status,r.source,r.title,r.address,r.auction_date,r.sqm,r.price,psm(r)?Math.round(psm(r)):'',r.first_seen,r.url])]);
 });
 document.querySelectorAll('[data-live-status]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-live-status]').forEach(x=>x.classList.toggle('active',x===b));liveStatus=b.dataset.liveStatus;renderLive();}));
-$('live-refresh').addEventListener('click',load);
+$('live-refresh').addEventListener('click',async()=>{ await load(true); if(!(await dispatchUpdate(true)) && !ls.get(GH.tokenKey)) banner('Φορτώθηκαν τα τελευταία δεδομένα. Για νέα συλλογή από τις πηγές, ενεργοποίησε την «Αυτόματη ανανέωση πηγών» (⚙).',''); });
 $('aade-refresh').addEventListener('click',load);
 ['aade-date','aade-category','aade-change'].forEach(id=>$(id).addEventListener('change',renderAade));
 $('aade-search').addEventListener('input',renderAade);
@@ -760,7 +808,7 @@ $('download-workbook').addEventListener('click',()=>{
 renderRanks();
 route();
 if(typeof L!=='undefined'){setupMap('yield'); setupMap('resale');} load();
-setInterval(load,5*60*1000);
+setInterval(()=>{ if(!refreshWatch) load(); },5*60*1000);
 })();
 </script>
 
