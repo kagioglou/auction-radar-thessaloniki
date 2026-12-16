@@ -1,1 +1,31 @@
-{"entries": []}
+{
+  "entries": [
+    {
+      "at": "2026-12-16T13:02:38+02:00",
+      "source": "eAuction24",
+      "ok": true,
+      "count": 6,
+      "note": null
+    },
+    {
+      "at": "2026-12-16T13:02:38+02:00",
+      "source": "Prosperty",
+      "ok": true,
+      "count": 342,
+      "note": null
+    },
+    {
+      "at": "2026-12-16T13:02:38+02:00",
+      "source": "Delfi",
+      "ok": true,
+      "count": 18,
+      "note": "666 ακίνητα ελέγχθηκαν σε όλη την Ελλάδα, 18 στην περιοχή Θεσσαλονίκης"
+    },
+    {
+      "at": "2026-12-16T13:02:38+02:00",
+      "source": "AADE",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.aade.gr/exypiretisi-enimerosi/dimoprasies — δεν υπάρχει αποθηκευμένο αντίγραφο data/aade_manual.html"
+    }
+  ]
+}
