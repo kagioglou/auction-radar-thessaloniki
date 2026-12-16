@@ -1,0 +1,32 @@
+name: Tests
+
+on:
+  push:
+    paths-ignore: ['data/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: pip install -r requirements.txt pytest
+      - name: Python syntax
+        run: python -m py_compile scraper.py tests/*.py
+      - name: Python tests
+        run: python -m pytest -q tests
+      - name: JavaScript tests
+        run: node tests/test_metrics.js
+      - name: JSON data files
+        run: python -c "import json,glob; [json.load(open(f,encoding='utf-8')) for f in glob.glob('data/**/*.json',recursive=True)]; print('JSON OK')"
