@@ -18,7 +18,7 @@ import re
 import sys
 import time
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Iterable
 from urllib.parse import urljoin, urlparse
@@ -65,16 +65,17 @@ SOURCE_LINKS = [
     {"name": "Delfi Properties", "url": "https://delfiproperties.gr/en"},
 ]
 
+# English catalogue only: the Greek pages list the same properties (same DP codes).
 DELFI_PAGES = [
     "https://delfiproperties.gr/en/properties/auction/residential",
+    "https://delfiproperties.gr/en/properties/auction/commercial",
     "https://delfiproperties.gr/en/properties/auction/land",
     "https://delfiproperties.gr/en/properties/sale/residential",
+    "https://delfiproperties.gr/en/properties/sale/commercial",
     "https://delfiproperties.gr/en/properties/sale/land",
-    "https://delfiproperties.gr/gr/properties/auction/residential",
-    "https://delfiproperties.gr/gr/properties/auction/land",
-    "https://delfiproperties.gr/gr/properties/sale/residential",
-    "https://delfiproperties.gr/gr/properties/sale/land",
 ]
+DELFI_MAX_PAGES = 40
+DELFI_DELAY = 0.6
 
 # Thessaloniki + areas the C&H radar already treats as relevant.
 THESS_TERMS = [
@@ -507,6 +508,8 @@ def delfi_price_from_text(text: str) -> float | None:
     the labelled value when present.
     """
     text = clean_text(text)
+    # Delfi's English pages write prices as "€76,000" (comma = thousands).
+    text = re.sub(r"€\s*(\d{1,3}(?:,\d{3})+)(?![\d,])", lambda m: "€" + m.group(1).replace(",", ""), text)
     labelled = re.findall(
         r"(?:Starting Bid|First Bid Price|Τιμή Πρώτης Προσφοράς|Price|Τιμή)\s*:?\s*€?\s*([\d.,]+)\s*€?",
         text,
@@ -566,103 +569,112 @@ def delfi_extract_address(card_text: str) -> str:
     return ""
 
 
+def delfi_card_fields(card_text: str) -> dict:
+    """Parse a Delfi catalogue card such as
+    ``Available €76,000 reserved price Gianitsa, Pella | Detached House 150 sqm``."""
+    text = clean_text(card_text)
+    rest = re.split(r"€\s*[\d.,]+\s*(?:reserved price|κατώτατη τιμή)?", text, flags=re.I)[-1].strip()
+    m = re.match(r"(.+?)\s*\|\s*(.+?)(?=\s+\d|$)", rest)
+    location = clean_text(m.group(1)) if m else ""
+    ptype = clean_text(m.group(2)) if m else ""
+    return {"location": location, "type": ptype}
+
+
 def scrape_delfi(session: requests.Session) -> list[dict]:
+    """Scan Delfi's public catalogue and keep Thessaloniki-area listings.
+
+    Delfi lists all of Greece, so a scan that finds properties but none in the
+    Thessaloniki area is a valid result (0 relevant listings), not a failure.
+    """
     out: dict[str, dict] = {}
-    success_pages = 0
+    seen_urls: set[str] = set()
     blocked = []
 
     for base in DELFI_PAGES:
-        no_new_pages = 0
-        for page in range(1, 31):
+        for page in range(1, DELFI_MAX_PAGES + 1):
             url = base if page == 1 else f"{base}?page={page}"
             try:
                 html = get(session, url)
-                success_pages += 1
             except Exception as exc:
                 blocked.append(f"{url}: {exc}")
-                # If the first page is blocked, don't waste 30 more requests on that path.
                 break
-
+            time.sleep(DELFI_DELAY)
             soup = BeautifulSoup(html, "lxml")
-            before = len(out)
-
-            # Delfi's public catalogue links use /property/<slug> in both languages.
-            anchors = soup.find_all("a", href=re.compile(r"/property/", re.I))
-            for a in anchors:
-                href = a.get("href") or ""
-                full = normalize_url("https://delfiproperties.gr", href)
+            new_on_page = 0
+            for a in soup.find_all("a", href=re.compile(r"/property/", re.I)):
+                full = normalize_url("https://delfiproperties.gr", a.get("href") or "")
                 if "/property/" not in full.lower():
                     continue
-
-                card = card_container(a, must_have=())
-                # Walk up if the generic card is too small/noisy; choose the smallest
-                # ancestor containing one property link and a price/location block.
+                if full not in seen_urls:
+                    seen_urls.add(full)
+                    new_on_page += 1
+                # Current Delfi markup: the whole card is the link. Older markup: walk
+                # up to the smallest ancestor holding one property link and a price.
+                card: Tag = a
                 node: Tag = a
-                best = card
                 for _ in range(8):
-                    if not isinstance(node, Tag):
-                        break
                     txt = clean_text(node.get_text(" ", strip=True))
-                    ids = [x for x in node.find_all("a", href=True) if "/property/" in (x.get("href") or "")]
-                    if len(ids) == 1 and len(txt) <= 2200 and "€" in txt:
-                        best = node
+                    links = [x for x in node.find_all("a", href=True) if "/property/" in (x.get("href") or "")]
+                    if "€" in txt and len(txt) <= 2200 and (node is a or len(links) == 1):
+                        card = node
                         break
-                    parent = node.parent
-                    if not isinstance(parent, Tag):
+                    if not isinstance(node.parent, Tag):
                         break
-                    node = parent
-                card = best
+                    node = node.parent
                 card_text = clean_text(card.get_text(" ", strip=True))
-                if not card_text or not relevant_delfi(card_text):
+                fields = delfi_card_fields(card_text)
+                # Delfi locations name the regional unit ("Neapoli, Thessaloniki West"),
+                # so match on it; short area names alone also occur elsewhere
+                # (Panorama in Attica, Arkalochori in Crete, Loutra Thermis in Lesvos).
+                if fields["location"]:
+                    if not re.search(r"thessaloniki|θεσσαλονίκ|θεσσαλονικ", fields["location"], re.I):
+                        continue
+                elif not relevant_delfi(card_text):
                     continue
-
                 price = delfi_price_from_text(card_text)
                 sqm = sqm_from_text(card_text)
-                title = delfi_extract_title(a, card, card_text)
-                address = delfi_extract_address(card_text)
-
-                transaction = "Auction" if re.search(r"\bAuction\b|Πλειστηριασ", card_text, re.I) else "Sale"
+                ptype = fields["type"] or title_from_text(card_text, "Ακίνητο")
+                location = fields["location"] or delfi_extract_address(card_text)
+                title = f"{ptype}{f' {num_text(sqm)} τ.μ.' if sqm else ''}{f' — {location}' if location else ''}"
+                transaction = "Auction" if "/auction/" in base or re.search(r"\bAuction\b|Πλειστηριασ", card_text, re.I) else "Sale"
                 flags = []
                 low = card_text.lower()
                 if "reserved price" in low or "κατώτατη τιμή" in low:
                     flags.append("Reserved price")
-                if "reduced" in low or "μειω" in low or "~~" in card_text:
+                if "reduced" in low or "μειω" in low:
                     flags.append("Reduced price")
-
                 ref = delfi_reference(full, card_text)
                 key = f"delfi:{ref.lower()}" if ref else stable_key("Delfi", full, title, sqm, price)
                 item = {
-                    "key": key,
-                    "source": "Delfi",
-                    "url": full,
-                    "title": title,
-                    "address": address,
-                    "sqm": sqm,
-                    "price": price,
-                    "transaction": transaction,
-                    "type": title.split(" in ")[0].split(" στην ")[0].split(" στην ")[0],
-                    "flags": flags,
-                    "source_page": url,
-                    "reference": ref,
+                    "key": key, "source": "Delfi", "url": full, "title": title,
+                    "address": location, "sqm": sqm, "price": price,
+                    "transaction": transaction, "type": ptype, "flags": flags,
+                    "source_page": url, "reference": ref,
                 }
+                if key in out and out[key]["transaction"] == "Auction":
+                    item["transaction"] = "Auction"  # listed in both catalogues: keep the auction
                 item["score_auto"] = auto_score(item)
                 out[key] = item
-
-            if len(out) == before:
-                no_new_pages += 1
-            else:
-                no_new_pages = 0
-            if no_new_pages >= 2:
+            if new_on_page == 0:
+                # Delfi repeats the last page for out-of-range page numbers.
                 break
 
-    if not out:
+    if not seen_urls:
         if blocked:
-            raise RuntimeError("Delfi public pages are not reachable from this runner (HTTP/network block).")
-        raise RuntimeError("0 listings parsed; source layout may have changed")
-
+            raise RuntimeError("Delfi public pages are not reachable from this runner: " + blocked[0][:160])
+        raise RuntimeError("0 Delfi properties found on catalogue pages; source layout may have changed")
+    DELFI_NOTE.clear()
+    DELFI_NOTE.append(f"{len(seen_urls)} ακίνητα ελέγχθηκαν σε όλη την Ελλάδα, {len(out)} στην περιοχή Θεσσαλονίκης")
     return list(out.values())
 
 
+def num_text(value: float | None) -> str:
+    if value is None:
+        return ""
+    return f"{value:,.2f}".rstrip("0").rstrip(".").replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+DELFI_NOTE: list[str] = []
 
 def aade_norm(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFD", clean_text(text).casefold())
@@ -693,6 +705,8 @@ def aade_events(root: Tag):
         if node.name == "a" and node.get("href"):
             yield from flush()
             label = clean_text(node.get_text(" ", strip=True))
+            # Pages saved from a browser carry the accessibility widget's suffix.
+            label = re.sub(r"\s*-\s*ανοίγει σε νέα καρτέλα$", "", label)
             yield ("link", label, str(node["href"]))
             return
         if node.name in blocks:
@@ -705,10 +719,56 @@ def aade_events(root: Tag):
     yield from flush()
 
 
+AADE_DOC_TYPES = [
+    ("διακηρυξ", "Διακήρυξη"),
+    ("ανακοινωσ", "Ανακοίνωση"),
+    ("στοιχεια", "Στοιχεία οχημάτων"),
+    ("καταλογ", "Κατάλογος"),
+    ("φωτογραφ", "Φωτογραφικό υλικό"),
+    ("αποτελεσμα", "Αποτελέσματα"),
+    ("οδηγι", "Οδηγίες"),
+]
+
+
+def aade_doc(label: str, url: str) -> dict:
+    """Describe an official AADE document link; nothing is inferred beyond label and file type."""
+    normalized = aade_norm(label)
+    kind = next((name for key, name in AADE_DOC_TYPES if key in normalized), "Έγγραφο")
+    ext = Path(urlparse(url).path).suffix.lower().lstrip(".")
+    fmt = {"xls": "Excel", "xlsx": "Excel", "pdf": "PDF", "zip": "ZIP", "doc": "Word", "docx": "Word",
+           "jpg": "Εικόνα", "jpeg": "Εικόνα", "png": "Εικόνα"}.get(ext, ext.upper() or "Σύνδεσμος")
+    return {"label": label, "url": url, "kind": kind, "format": fmt}
+
+
+def aade_category_and_flags(text: str) -> tuple[str, list[str]]:
+    """Main category plus every vehicle/material group named in the official heading text."""
+    if any(x in text for x in ("τελουσ κυκλου", "διαλυσησ", "οτκζ", "ο.τ.κ.ζ")):
+        category = "Διάλυση / ΟΤΚΖ"
+    elif "κυκλοφορια" in text:
+        category = "Οχήματα κυκλοφορίας"
+    elif any(x in text for x in ("πλωτ", "σκαφ", "αεροσκαφ")):
+        category = "Πλωτά / εναέρια μέσα"
+    elif any(x in text for x in ("οχημα", "φορτη", "δικυκ", "μηχανημα")):
+        category = "Οχήματα / μηχανήματα"
+    else:
+        category = "Υλικά / λοιπά"
+    flags = [category]
+    for key, flag in (("φορτη", "Φορτηγά"), ("μηχανημα", "Μηχανήματα"), ("δικυκ", "Δίκυκλα"),
+                      ("τελουσ κυκλου", "Τέλους κύκλου ζωής"), ("διαλυσ", "Διάλυση")):
+        if key in text and flag not in flags:
+            flags.append(flag)
+    return category, flags
+
+
 def parse_aade(html: str) -> list[dict]:
     soup = BeautifulSoup(html, "lxml")
     root = soup.find("main") or soup.find("article") or soup.body or soup
     date_re = re.compile(r"(?<!\d)(\d{1,2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(20\d{2})(?!\d)")
+    # Text such as "Ανακοίνωση και Διακήρυξη Δημοπρασίας και Φωτογραφικό υλικό:" only
+    # lists the attached documents; the goods description may follow on the same line.
+    doc_intro_re = re.compile(r"^(?:ανακοινωση|διακηρυξη δημοπρασιασ)[^:]*:?\s*")
+    month_re = re.compile(r"(?:ιανουαριοσ|φεβρουαριοσ|μαρτιοσ|απριλιοσ|μαιοσ|ιουνιοσ|ιουλιοσ|"
+                          r"αυγουστοσ|σεπτεμβριοσ|οκτωβριοσ|νοεμβριοσ|δεκεμβριοσ)")
     records = {}
     current = None
     headings = 0
@@ -720,19 +780,9 @@ def parse_aade(html: str) -> list[dict]:
         # Prefer the individual declaration over a shared announcement.
         primary = next((d for d in docs if aade_norm(d["label"]).startswith(("διακηρυξη", "δημοπρασια"))), docs[0])
         desc = " · ".join(dict.fromkeys(current.pop("details")))
-        text = aade_norm(desc)
-        if any(x in text for x in ("τελουσ κυκλου", "διαλυσησ", "οτκζ", "ο.τ.κ.ζ")):
-            category = "Διάλυση / ΟΤΚΖ"
-        elif "κυκλοφορια" in text:
-            category = "Οχήματα κυκλοφορίας"
-        elif any(x in text for x in ("πλωτ", "σκαφ", "αεροσκαφ")):
-            category = "Πλωτά / εναέρια μέσα"
-        elif any(x in text for x in ("οχημα", "φορτη", "δικυκ", "μηχανημα")):
-            category = "Οχήματα / μηχανήματα"
-        else:
-            category = "Υλικά / λοιπά"
+        category, flags = aade_category_and_flags(aade_norm(desc))
         current.update(url=primary["url"], category=category, type=category,
-                       description=desc, flags=[category], sqm=None, price=None,
+                       description=desc, flags=flags, sqm=None, price=None,
                        source="AADE", transaction="Auction", source_page=AADE_URL,
                        score_auto=0.0)
         if current["key"] in records:
@@ -759,28 +809,40 @@ def parse_aade(html: str) -> list[dict]:
             identity = re.sub(r"\s+", "", aade_norm(label[:match.start()])) + "|" + date
             key = "aade:" + hashlib.sha256(identity.encode()).hexdigest()[:24]
             authority = clean_text(re.split(r"\s*\(", label, maxsplit=1)[0])
-            current = {"key": key, "title": label, "address": authority,
+            number = re.search(r"\(\s*(\d{2,6})\s*/", label)
+            current = {"key": key, "title": label, "address": authority, "authority": authority,
+                       "auction_no": number.group(1) if number else None,
                        "auction_date": date, "details": [], "documents": []}
             if kind == "link" and href:
                 url = urljoin(AADE_URL, href)
                 if urlparse(url).scheme in ("https", "http") and urlparse(url).hostname in ("www.aade.gr", "aade.gr"):
-                    current["documents"].append({"label": "Διακήρυξη", "url": url})
+                    current["documents"].append(aade_doc("Διακήρυξη", url))
             continue
         if current is None:
             continue
+        if normalized.startswith(("δημοπρασιεσ προηγουμενων ετων", "σχετικεσ διαταξεισ")):
+            # End of the auction list; sidebar links must not attach to the last notice.
+            finish(); current = None
+            continue
         if kind == "link":
-            if not any(x in normalized for x in ("ανακοινωσ", "διακηρυξ", "δημοπρασ", "στοιχεια", "φωτογραφ", "υλικ", "αποτελεσμα", "οδηγι", "καταλογ")):
+            if not any(x in normalized for x in ("ανακοινωσ", "διακηρυξ", "δημοπρασ", "στοιχεια", "φωτογραφ", "υλικ", "αποτελεσμα", "καταλογ")):
                 continue
             url = urljoin(AADE_URL, href)
             if urlparse(url).scheme not in ("https", "http") or urlparse(url).hostname not in ("www.aade.gr", "aade.gr"):
                 continue
-            doc = {"label": label, "url": url}
-            if doc not in current["documents"]:
+            doc = aade_doc(label, url)
+            if all(d["url"] != url for d in current["documents"]):
                 current["documents"].append(doc)
-        elif label and not normalized.startswith(("ανακοινωση", "διακηρυξη δημοπρασιασ", "δημοπρασιεσ ")):
-            # Category text follows the announcement heading, before documents.
-            if not current["documents"] and not re.fullmatch(r"[α-ω]+(?:ος|ιου)", normalized):
-                current["details"].append(label)
+        elif label and not current["documents"]:
+            # Goods description follows the heading, before the documents.
+            detail = doc_intro_re.sub("", normalized) if normalized.startswith(("ανακοινωση", "διακηρυξη δημοπρασιασ")) else normalized
+            if not detail or normalized.startswith("δημοπρασιεσ ") or month_re.fullmatch(normalized):
+                continue
+            if detail != normalized:
+                # Keep the original spelling of the part after the "documents:" prefix.
+                cut = len(label) - len(detail)
+                label = clean_text(label[cut:]) if cut > 0 else label
+            current["details"].append(label.rstrip(" :"))
     finish()
     if not records or len(records) < headings * 0.6:
         raise RuntimeError(f"AADE: only {len(records)} usable notices from {headings} headings; check page layout")
@@ -791,17 +853,47 @@ AADE_NOTE: list[str] = []
 
 
 def scrape_aade(session: requests.Session) -> list[dict]:
-    """Live page first; if AADE blocks the runner, use a browser-saved copy."""
+    """Live page first; if AADE refuses the runner, use a browser-saved copy.
+
+    AADE answers HTTP 403 to GitHub's servers. No attempt is made to get around
+    that: the fallback is a copy of the page saved by the user from a browser
+    as data/aade_manual.html (see README).
+    """
     AADE_NOTE.clear()
     try:
         return parse_aade(get(session, AADE_URL))
     except Exception as exc:
         manual = DATA / "aade_manual.html"
         if not manual.exists():
-            raise
+            raise RuntimeError(f"{str(exc)[:160]} — δεν υπάρχει αποθηκευμένο αντίγραφο data/aade_manual.html") from exc
         records = parse_aade(manual.read_text(encoding="utf-8", errors="replace"))
-        AADE_NOTE.append(f"από χειροκίνητο αντίγραφο (live: {str(exc)[:80]})")
+        saved = manual_copy_date(manual)
+        AADE_NOTE.append(f"από αντίγραφο σελίδας ΑΑΔΕ{f' της {saved}' if saved else ''} (η ΑΑΔΕ απαντά: {str(exc)[:60]})")
         return records
+
+
+def manual_copy_date(path: Path) -> str | None:
+    """Date the manual AADE copy was committed (git), else file mtime."""
+    try:
+        import subprocess
+        out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", str(path)], cwd=ROOT,
+                             capture_output=True, text=True, timeout=10).stdout.strip()
+        dt = datetime.fromisoformat(out) if out else datetime.fromtimestamp(path.stat().st_mtime, timezone.utc)
+        return dt.astimezone(ATHENS_TZ).strftime("%d/%m/%Y %H:%M")
+    except Exception:
+        return None
+
+
+SOURCE_LOG_FILE = DATA / "source_log.json"
+SOURCE_LOG_MAX = 1000
+REMOVED_VISIBLE_DAYS = 30
+
+
+def append_source_log(entries: list[dict]) -> None:
+    """Keep a rolling log of every source check (successes and errors)."""
+    log = load_json(SOURCE_LOG_FILE, {"entries": []})
+    log["entries"] = (entries + log.get("entries", []))[:SOURCE_LOG_MAX]
+    dump_json(SOURCE_LOG_FILE, log)
 
 
 def load_json(path: Path, default):
@@ -879,7 +971,11 @@ def cleanup_history_duplicates(history: dict) -> int:
     return removed
 
 
-def merge(history: dict, source_results: dict[str, list[dict]], source_ok: dict[str, bool], now: str, week: str) -> list[dict]:
+def merge(history: dict, source_results: dict[str, list[dict]], source_ok: dict[str, bool], now: str, week: str,
+          removed_since: str = "") -> list[dict]:
+    """Merge one run into history. ``removed_since`` (ISO time) keeps recently
+    removed listings in the feed so the app can show them under "Αφαιρέθηκαν";
+    an empty string keeps none."""
     records = history.setdefault("records", {})
     current_keys_by_source: dict[str, set[str]] = {s:set() for s in source_results}
     out = []
@@ -900,6 +996,7 @@ def merge(history: dict, source_results: dict[str, list[dict]], source_ok: dict[
                 rec = {**old, **item, "last_seen": now, "active": True, "status": "CHANGE" if changes else "ACTIVE", "changes": changes}
                 rec.setdefault("first_seen", old.get("first_seen", now))
                 rec.setdefault("first_seen_week", old.get("first_seen_week", week))
+            rec.pop("stale", None)
             rec["score_auto"] = auto_score(rec)
             records[key] = rec
             out.append(rec)
@@ -913,10 +1010,18 @@ def merge(history: dict, source_results: dict[str, list[dict]], source_ok: dict[
                 rec["status"] = "REMOVED"
                 rec["removed_at"] = now
 
-    # Preserve the last known AADE notices during a temporary outage; retain
-    # removed notices for the dedicated archive view. Other sources unchanged.
+    # A source that failed this run keeps its last known records in the feed,
+    # marked stale, instead of disappearing from the app. AADE additionally keeps
+    # its removed notices for the dedicated archive view.
     for key, rec in records.items():
-        if rec.get("source") == "AADE" and key not in current_keys_by_source.get("AADE", set()):
+        source = rec.get("source")
+        if key in current_keys_by_source.get(source, set()):
+            continue
+        if source == "AADE":
+            out.append({**rec, "stale": not source_ok.get(source, False)})
+        elif not source_ok.get(source, True) and rec.get("active"):
+            out.append({**rec, "stale": True})
+        elif removed_since and not rec.get("active") and str(rec.get("removed_at") or "") >= removed_since:
             out.append(rec)
 
     out.sort(key=lambda x: (x.get("status") == "NEW", x.get("status") == "CHANGE", x.get("score_auto") or 0), reverse=True)
@@ -953,30 +1058,44 @@ def main() -> int:
     results: dict[str, list[dict]] = {}
     source_meta = {}
     source_ok = {}
+    status = history.setdefault("source_status", {})
+    log_entries = []
     for name, fn in jobs.items():
+        prev = status.get(name, {})
         try:
             items = fn(session)
-            if not items:
+            if not items and name != "Delfi":
                 raise RuntimeError("0 listings parsed; source layout may have changed")
             results[name] = items
             source_ok[name] = True
-            source_meta[name] = {"ok":True,"count":len(items),"checked_at":now,"error":None}
-            if name == "AADE" and AADE_NOTE:
-                source_meta[name]["error"] = AADE_NOTE[0]
-            print(f"{name}: {len(items)}")
+            note = AADE_NOTE[0] if name == "AADE" and AADE_NOTE else DELFI_NOTE[0] if name == "Delfi" and DELFI_NOTE else None
+            status[name] = {"last_success_at": now, "last_success_count": len(items)}
+            source_meta[name] = {"ok": True, "count": len(items), "checked_at": now, "error": None,
+                                 "note": note, "last_success_at": now, "last_success_count": len(items)}
+            print(f"{name}: {len(items)}{f' ({note})' if note else ''}")
+            log_entries.append({"at": now, "source": name, "ok": True, "count": len(items), "note": note})
         except Exception as exc:
             results[name] = []
             source_ok[name] = False
-            source_meta[name] = {"ok":False,"count":0,"checked_at":now,"error":str(exc)[:300]}
+            own = [r for r in history.get("records", {}).values() if r.get("source") == name]
+            kept = sum(1 for r in own if r.get("active"))
+            # Before this field existed, the newest last_seen is the last successful check.
+            last_ok = prev.get("last_success_at") or max((str(r.get("last_seen") or "") for r in own), default="") or None
+            source_meta[name] = {"ok": False, "count": 0, "checked_at": now, "error": str(exc)[:300],
+                                 "last_success_at": last_ok,
+                                 "last_success_count": prev.get("last_success_count"), "kept": kept}
             print(f"{name}: ERROR {exc}", file=sys.stderr)
+            log_entries.append({"at": now, "source": name, "ok": False, "error": str(exc)[:300]})
 
-    current = merge(history, results, source_ok, now, week)
+    removed_since = (now_local() - timedelta(days=REMOVED_VISIBLE_DAYS)).isoformat(timespec="seconds")
+    current = merge(history, results, source_ok, now, week, removed_since)
     history["updated_at"] = now
     history["last_week_key"] = week
     dump_json(HISTORY_FILE, history)
     dump_json(CURRENT_FILE, {"updated_at":now,"week":week,"sources":source_meta,"source_links":SOURCE_LINKS,"items":current})
     if not WEEKLY_INDEX_FILE.exists():
         dump_json(WEEKLY_INDEX_FILE, weekly_index)
+    append_source_log(log_entries)
 
     # We succeed when at least one source worked, so one temporary source outage does not block the radar.
     return 0 if any(source_ok.values()) else 2

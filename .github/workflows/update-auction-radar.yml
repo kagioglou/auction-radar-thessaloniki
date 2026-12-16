@@ -2,8 +2,11 @@ name: Update Auction Radar
 
 on:
   schedule:
-    - cron: '17 * * * *'   # hourly; GitHub may delay scheduled jobs slightly
+    - cron: '17 * * * *'   # hourly; GitHub may delay or skip scheduled runs when busy
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/aade_manual.html']   # a newly uploaded AADE page copy is processed at once
 
 permissions:
   contents: write
@@ -15,19 +18,37 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
       - name: Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Check Python syntax
+        run: python -m py_compile scraper.py
       - name: Scrape sources and update history
+        id: scrape
+        # A failing source never stops the others; the step only fails when no source worked.
+        # The data is committed in either case, so the last known data and the error log are kept.
+        continue-on-error: true
         run: python scraper.py
+      - name: Check data files
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for f in ["data/current.json", "data/history.json", "data/weekly_index.json", "data/source_log.json"]:
+              if pathlib.Path(f).exists():
+                  json.loads(pathlib.Path(f).read_text(encoding="utf-8"))
+          h = json.loads(pathlib.Path("data/history.json").read_text(encoding="utf-8"))
+          assert len(h.get("records", {})) > 0, "history.json has no records"
+          print("data files OK:", len(h["records"]), "history records")
+          PY
       - name: Commit data changes
         run: |
           git config user.name "auction-radar-bot"
@@ -37,5 +58,24 @@ jobs:
             echo "No data changes"
           else
             git commit -m "chore: update auction radar data"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && break
+              sleep 5
+            done
           fi
+      - name: Report source status
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          c = json.load(open("data/current.json", encoding="utf-8"))
+          print("| Πηγή | Κατάσταση | Εγγραφές | Τελευταία επιτυχία | Σημείωση / σφάλμα |")
+          print("|---|---|---|---|---|")
+          for name, s in c["sources"].items():
+              print(f"| {name} | {'OK' if s['ok'] else 'ΣΦΑΛΜΑ'} | {s['count']} | {s.get('last_success_at') or '—'} | {(s.get('error') or s.get('note') or '').replace('|','/')} |")
+          PY
+      - name: Fail if no source worked
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "::error::No source could be updated in this run. The last known data were kept."
+          exit 1
