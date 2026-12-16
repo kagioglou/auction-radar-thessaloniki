@@ -720,6 +720,8 @@ def aade_events(root: Tag):
 
 
 AADE_DOC_TYPES = [
+    ("αναβολ", "Αναβολή"),
+    ("ματαιω", "Ματαίωση"),
     ("διακηρυξ", "Διακήρυξη"),
     ("ανακοινωσ", "Ανακοίνωση"),
     ("στοιχεια", "Στοιχεία οχημάτων"),
@@ -727,6 +729,8 @@ AADE_DOC_TYPES = [
     ("φωτογραφ", "Φωτογραφικό υλικό"),
     ("αποτελεσμα", "Αποτελέσματα"),
     ("οδηγι", "Οδηγίες"),
+    ("υλικ", "Κατάλογος υλικών"),
+    ("δημοπρασ", "Διακήρυξη"),
 ]
 
 
@@ -779,8 +783,19 @@ def parse_aade(html: str) -> list[dict]:
         docs = current["documents"]
         # Prefer the individual declaration over a shared announcement.
         primary = next((d for d in docs if aade_norm(d["label"]).startswith(("διακηρυξη", "δημοπρασια"))), docs[0])
-        desc = " · ".join(dict.fromkeys(current.pop("details")))
+        details = current.pop("details")
+        # "Έγκριση Αποτελεσμάτων" is a status line, not part of the goods description.
+        approved = any(aade_norm(d).startswith("εγκριση αποτελεσματων") for d in details)
+        details = [d for d in details if not aade_norm(d).startswith("εγκριση αποτελεσματων")]
+        desc = " · ".join(dict.fromkeys(details))
         category, flags = aade_category_and_flags(aade_norm(desc))
+        kinds = {d["kind"] for d in docs}
+        if "Αναβολή" in kinds:
+            flags.append("Αναβολή")
+        if "Ματαίωση" in kinds:
+            flags.append("Ματαίωση")
+        if approved or "Αποτελέσματα" in kinds:
+            flags.append("Έγκριση αποτελεσμάτων")
         current.update(url=primary["url"], category=category, type=category,
                        description=desc, flags=flags, sqm=None, price=None,
                        source="AADE", transaction="Auction", source_page=AADE_URL,
@@ -863,13 +878,43 @@ def scrape_aade(session: requests.Session) -> list[dict]:
     try:
         return parse_aade(get(session, AADE_URL))
     except Exception as exc:
-        manual = DATA / "aade_manual.html"
-        if not manual.exists():
+        manual = find_manual_copy()
+        if manual is None:
             raise RuntimeError(f"{str(exc)[:160]} — δεν υπάρχει αποθηκευμένο αντίγραφο data/aade_manual.html") from exc
         records = parse_aade(manual.read_text(encoding="utf-8", errors="replace"))
         saved = manual_copy_date(manual)
         AADE_NOTE.append(f"από αντίγραφο σελίδας ΑΑΔΕ{f' της {saved}' if saved else ''} (η ΑΑΔΕ απαντά: {str(exc)[:60]})")
         return records
+
+
+def find_manual_copy() -> Path | None:
+    """The AADE page copy uploaded by the user to data/.
+
+    Any .html file in data/ is accepted (browsers name it e.g. "Δημοπρασίες _ ΑΑΔΕ.html").
+    The newest one is renamed to data/aade_manual.html and older copies are removed,
+    so the folder always holds a single, current copy.
+    """
+    copies = [p for p in DATA.glob("*.html") if p.is_file()]
+    if not copies:
+        return None
+    def committed(p: Path) -> str:
+        try:
+            import subprocess
+            return subprocess.run(["git", "log", "-1", "--format=%cI", "--", p.name], cwd=DATA,
+                                  capture_output=True, text=True, timeout=10).stdout.strip() or ""
+        except Exception:
+            return ""
+    newest = max(copies, key=lambda p: (committed(p), p.stat().st_mtime))
+    target = DATA / "aade_manual.html"
+    if newest != target:
+        if not newest.read_text(encoding="utf-8", errors="replace").count("Δημοπρασ"):
+            return target if target.exists() else None
+        newest.replace(target)
+        print(f"AADE copy {newest.name} -> {target.name}")
+    for p in copies:
+        if p not in (newest, target) and p.exists() and "Δημοπρασ" in p.read_text(encoding="utf-8", errors="replace"):
+            p.unlink()
+    return target
 
 
 def manual_copy_date(path: Path) -> str | None:

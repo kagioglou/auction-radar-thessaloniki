@@ -80,14 +80,25 @@ class AadeParserTest(unittest.TestCase):
         doc = scraper.aade_doc("Στοιχεία Οχημάτων", "https://www.aade.gr/sites/default/files/x/4239.xlsx")
         self.assertEqual((doc["kind"], doc["format"]), ("Στοιχεία οχημάτων", "Excel"))
 
-    def test_blocked_live_page_uses_manual_copy(self):
-        with mock.patch.object(scraper, "get", side_effect=RuntimeError("403 Client Error: Forbidden")), \
-             mock.patch.object(scraper, "DATA", FIXTURE.parent), \
-             mock.patch("pathlib.Path.exists", return_value=True), \
-             mock.patch("pathlib.Path.read_text", return_value=FIXTURE.read_text(encoding="utf-8")):
-            records = scraper.scrape_aade(None)
-        self.assertEqual(len(records), 5)
-        self.assertIn("403", scraper.AADE_NOTE[0])
+    def test_blocked_live_page_uses_uploaded_copy_any_name(self):
+        import tempfile, shutil
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = pathlib.Path(tmp)
+            shutil.copy(FIXTURE, tmp / "Δημοπρασίες _ ΑΑΔΕ.html")
+            with mock.patch.object(scraper, "get", side_effect=RuntimeError("403 Client Error: Forbidden")), \
+                 mock.patch.object(scraper, "DATA", tmp):
+                records = scraper.scrape_aade(None)
+            self.assertEqual(len(records), 5)
+            self.assertIn("403", scraper.AADE_NOTE[0])
+            self.assertEqual([p.name for p in tmp.glob("*.html")], ["aade_manual.html"])
+
+    def test_postponement_flag(self):
+        html = FIXTURE.read_text(encoding="utf-8").replace(
+            ">Διακήρυξη</a>\n      <a href=\"/sites/default/files/dimoprasies/2026-12/4241.",
+            ">Διακήρυξη</a>\n      <a href=\"/sites/default/files/dimoprasies/2026-12/anavoli_4241.pdf\">Αναβολή Δημοπρασίας</a>\n      <a href=\"/sites/default/files/dimoprasies/2026-12/4241.", 1)
+        rec = next(r for r in scraper.parse_aade(html) if r["auction_no"] == "4241")
+        self.assertIn("Αναβολή", rec["flags"])
+        self.assertIn("Αναβολή", [d["kind"] for d in rec["documents"]])
 
     def test_blocked_live_page_without_copy_fails_clearly(self):
         with mock.patch.object(scraper, "get", side_effect=RuntimeError("403 Client Error: Forbidden")), \

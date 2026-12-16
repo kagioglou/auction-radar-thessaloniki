@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['data/aade_manual.html']   # a newly uploaded AADE page copy is processed at once
+    paths: ['data/*.html']   # a newly uploaded AADE page copy is processed at once
 
 permissions:
   contents: write
