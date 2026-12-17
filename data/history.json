@@ -832,7 +832,7 @@
       "score_auto": 5.0,
       "first_seen": "2026-09-17T12:26:19+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -853,7 +853,7 @@
       "score_auto": 23.0,
       "first_seen": "2026-09-17T12:26:19+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -925,7 +925,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-09-17T16:14:22+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -952,7 +952,7 @@
       "score_auto": 6.0,
       "first_seen": "2026-09-17T16:14:22+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -979,7 +979,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:14:22+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1005,7 +1005,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:14:22+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1029,7 +1029,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:14:22+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1055,7 +1055,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:14:22+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1071,7 +1071,7 @@
       "title": "Διαμέρισμα, 140 τ.μ., Κέντρο Θεσσαλονίκης 140 τ.μ. 4ος όροφος 3 υ/δ ΑΠΟΚΛΕΙΣΤΙΚΟ ΕΠΕΝΔΥΤΙΚΟ",
       "address": "Κέντρο Θεσσαλονίκης 140 τ.μ. 4ος όροφος 3 υ/δ ΑΠΟΚΛΕΙΣΤΙΚΟ ΕΠΕΝΔΥΤΙΚΟ",
       "sqm": 140.0,
-      "price": 650000.0,
+      "price": 610000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [
@@ -1084,10 +1084,16 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": [],
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "price",
+          "from": 650000.0,
+          "to": 610000.0
+        }
+      ],
       "removed_at": "2026-10-20T14:40:43+03:00"
     },
     "prosperty:/listings/14150": {
@@ -1110,7 +1116,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -1236,7 +1242,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1260,7 +1266,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1284,7 +1290,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1308,7 +1314,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1356,7 +1362,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1380,7 +1386,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1428,7 +1434,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1453,10 +1459,10 @@
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
       "last_seen": "2026-12-17T12:35:41+02:00",
-      "active": true,
-      "status": "ACTIVE",
+      "active": false,
+      "status": "REMOVED",
       "changes": [],
-      "removed_at": "2026-10-20T14:40:43+03:00"
+      "removed_at": "2026-12-17T21:44:46+02:00"
     },
     "prosperty:/listings/15283": {
       "key": "prosperty:/listings/15283",
@@ -1476,7 +1482,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1500,7 +1506,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -1551,7 +1557,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1575,7 +1581,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1601,7 +1607,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1627,7 +1633,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1653,7 +1659,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1679,7 +1685,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1806,7 +1812,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1830,7 +1836,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1854,7 +1860,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1878,7 +1884,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1932,7 +1938,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -1958,7 +1964,7 @@
       "score_auto": 12.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2008,7 +2014,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2056,7 +2062,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2080,7 +2086,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2116,24 +2122,40 @@
       "url": "https://theprosperty.com/listings/18592/",
       "title": "Μεικτής Χρήσης, 5444 τ.μ., Βαρδάρης - Λαχανόκηποι 5.444 τ.μ.",
       "address": "Βαρδάρης - Λαχανόκηποι 5.444 τ.μ.",
-      "sqm": 51.0,
-      "price": 179000.0,
+      "sqm": 140.0,
+      "price": 130000.0,
       "transaction": "Sale",
       "type": "Μεικτής Χρήσης",
       "flags": [
         "Ακίνητα EUROBANK"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki/?page=4",
-      "floor": "4ος όροφος",
+      "floor": "3ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 2.0,
+      "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": [],
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 51.0,
+          "to": 140.0
+        },
+        {
+          "field": "price",
+          "from": 179000.0,
+          "to": 130000.0
+        },
+        {
+          "field": "floor",
+          "from": "4ος όροφος",
+          "to": "3ος όροφος"
+        }
+      ],
       "removed_at": "2026-10-20T14:40:43+03:00"
     },
     "prosperty:/listings/17954": {
@@ -2154,7 +2176,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2178,7 +2200,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2226,7 +2248,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2250,7 +2272,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2442,7 +2464,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2492,7 +2514,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2518,7 +2540,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2542,7 +2564,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2592,7 +2614,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2640,7 +2662,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2712,7 +2734,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2738,7 +2760,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2764,7 +2786,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2790,7 +2812,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2816,7 +2838,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2843,7 +2865,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2895,7 +2917,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2921,7 +2943,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2947,7 +2969,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -2999,7 +3021,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3025,7 +3047,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3052,7 +3074,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3130,7 +3152,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3156,7 +3178,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3182,7 +3204,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3234,7 +3256,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3312,7 +3334,7 @@
       "score_auto": 37.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3338,7 +3360,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3394,7 +3416,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3421,7 +3443,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3445,7 +3467,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3469,7 +3491,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3493,7 +3515,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3506,7 +3528,7 @@
       "title": "Διαμέρισμα, 60 τ.μ., Εύοσμος 60 τ.μ. 3ος όροφος 1 υ/δ",
       "address": "Εύοσμος 60 τ.μ. 3ος όροφος 1 υ/δ",
       "sqm": 60.0,
-      "price": 160000.0,
+      "price": 150000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [],
@@ -3514,13 +3536,19 @@
       "floor": "3ος όροφος",
       "bedrooms": 1,
       "parking": null,
-      "score_auto": 2.0,
+      "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": [],
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "price",
+          "from": 160000.0,
+          "to": 150000.0
+        }
+      ],
       "removed_at": "2026-10-20T14:40:43+03:00"
     },
     "prosperty:/listings/19900": {
@@ -3541,7 +3569,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3566,10 +3594,10 @@
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
       "last_seen": "2026-12-17T12:35:41+02:00",
-      "active": true,
-      "status": "ACTIVE",
+      "active": false,
+      "status": "REMOVED",
       "changes": [],
-      "removed_at": "2026-10-20T14:40:43+03:00"
+      "removed_at": "2026-12-17T21:44:46+02:00"
     },
     "prosperty:/listings/19896": {
       "key": "prosperty:/listings/19896",
@@ -3639,7 +3667,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3665,7 +3693,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3691,7 +3719,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3717,7 +3745,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3743,7 +3771,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3769,7 +3797,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3795,7 +3823,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3821,7 +3849,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3847,7 +3875,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3873,7 +3901,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3899,7 +3927,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3925,7 +3953,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -3951,7 +3979,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4003,7 +4031,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4055,7 +4083,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4081,7 +4109,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4107,7 +4135,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4159,7 +4187,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4185,7 +4213,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4211,7 +4239,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4262,7 +4290,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4286,7 +4314,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4312,7 +4340,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4338,7 +4366,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4430,14 +4458,14 @@
       "transaction": "Sale",
       "type": "Μεζονέτα",
       "flags": [],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=6",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
       "floor": "Ισόγειο",
       "bedrooms": 4,
       "parking": null,
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4488,10 +4516,10 @@
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
       "last_seen": "2026-12-17T12:35:41+02:00",
-      "active": true,
-      "status": "ACTIVE",
+      "active": false,
+      "status": "REMOVED",
       "changes": [],
-      "removed_at": "2026-10-20T14:40:43+03:00"
+      "removed_at": "2026-12-17T21:44:46+02:00"
     },
     "prosperty:/listings/16143": {
       "key": "prosperty:/listings/16143",
@@ -4513,7 +4541,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4563,7 +4591,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4589,7 +4617,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4615,7 +4643,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4663,7 +4691,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4741,7 +4769,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4765,7 +4793,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4789,7 +4817,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4813,7 +4841,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4837,7 +4865,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4856,14 +4884,14 @@
       "flags": [
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=7",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=6",
       "floor": "1ος όροφος",
       "bedrooms": 4,
       "parking": 1,
       "score_auto": 0.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4915,7 +4943,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4939,7 +4967,7 @@
       "score_auto": 12.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4965,7 +4993,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -4991,7 +5019,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5017,7 +5045,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5043,7 +5071,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5069,7 +5097,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5147,7 +5175,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5173,7 +5201,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5199,7 +5227,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5225,7 +5253,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5251,7 +5279,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5277,7 +5305,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5330,7 +5358,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5356,7 +5384,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5382,7 +5410,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5401,14 +5429,14 @@
       "flags": [
         "Ακίνητα EUROBANK"
       ],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=8",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=7",
       "floor": "1ος όροφος",
       "bedrooms": 3,
       "parking": null,
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5427,14 +5455,14 @@
       "flags": [
         "Ακίνητα EUROBANK"
       ],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=8",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=7",
       "floor": "1ος όροφος",
       "bedrooms": 3,
       "parking": null,
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5460,7 +5488,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5513,7 +5541,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5539,7 +5567,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5565,7 +5593,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5591,7 +5619,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5643,7 +5671,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5670,7 +5698,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5722,7 +5750,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5794,7 +5822,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5818,7 +5846,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5919,7 +5947,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-09-17T16:26:50+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -5962,14 +5990,14 @@
       "flags": [
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=7",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=6",
       "floor": "1ος όροφος",
       "bedrooms": 4,
       "parking": 1,
       "score_auto": 0.0,
       "first_seen": "2026-09-17T16:46:11+03:00",
       "first_seen_week": "2026-W38",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6087,7 +6115,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-09-24T11:30:24+03:00",
       "first_seen_week": "2026-W39",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6111,7 +6139,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-09-24T15:34:24+03:00",
       "first_seen_week": "2026-W39",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6137,7 +6165,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-09-24T15:34:24+03:00",
       "first_seen_week": "2026-W39",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6161,7 +6189,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-24T16:30:08+03:00",
       "first_seen_week": "2026-W39",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6598,14 +6626,14 @@
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki/?page=4",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki/?page=3",
       "floor": "4ος όροφος",
       "bedrooms": 2,
       "parking": null,
       "score_auto": 2.0,
       "first_seen": "2026-09-30T12:31:47+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6629,7 +6657,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-09-30T17:34:50+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6701,7 +6729,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-10-01T12:32:58+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6725,7 +6753,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-10-01T12:32:58+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6749,7 +6777,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-01T15:38:33+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6821,7 +6849,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-02T18:50:45+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6871,7 +6899,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-10-02T18:50:45+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6895,7 +6923,7 @@
       "score_auto": 6.0,
       "first_seen": "2026-10-02T18:50:45+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -6939,7 +6967,7 @@
       "score_auto": 42.0,
       "first_seen": "2026-10-03T03:31:16+03:00",
       "first_seen_week": "2026-W40",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -7052,7 +7080,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-10-06T13:21:23+03:00",
       "first_seen_week": "2026-W41",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7078,7 +7106,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-06T20:12:39+03:00",
       "first_seen_week": "2026-W41",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7150,7 +7178,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-07T11:41:51+03:00",
       "first_seen_week": "2026-W41",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7200,7 +7228,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-10-09T12:07:41+03:00",
       "first_seen_week": "2026-W41",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7224,7 +7252,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-09T19:14:39+03:00",
       "first_seen_week": "2026-W41",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7248,7 +7276,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-12T20:57:26+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7272,7 +7300,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-10-12T20:57:26+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7298,7 +7326,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-10-12T20:57:26+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7438,7 +7466,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-13T19:01:15+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7486,7 +7514,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-15T18:03:04+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7512,7 +7540,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-15T18:03:04+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7538,7 +7566,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-15T18:03:04+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7564,7 +7592,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-10-15T18:03:04+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7588,7 +7616,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-10-15T18:03:04+03:00",
       "first_seen_week": "2026-W42",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7750,7 +7778,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-10-19T18:38:10+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7774,7 +7802,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-19T18:38:10+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": [],
@@ -7800,7 +7828,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-10-20T20:10:10+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -7823,7 +7851,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-10-21T13:11:50+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -7890,7 +7918,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-22T18:19:33+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -7937,7 +7965,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-10-22T18:19:33+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -7988,7 +8016,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-10-23T13:06:07+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8013,7 +8041,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-23T13:06:07+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8038,7 +8066,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-10-23T13:06:07+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8087,7 +8115,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-10-23T18:06:12+03:00",
       "first_seen_week": "2026-W43",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8222,7 +8250,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-10-29T18:09:00+02:00",
       "first_seen_week": "2026-W44",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8293,7 +8321,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-11-03T17:10:41+02:00",
       "first_seen_week": "2026-W45",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8316,7 +8344,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-11-03T17:10:41+02:00",
       "first_seen_week": "2026-W45",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8339,7 +8367,7 @@
       "score_auto": 6.0,
       "first_seen": "2026-11-03T17:10:41+02:00",
       "first_seen_week": "2026-W45",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8410,7 +8438,7 @@
       "score_auto": 5.0,
       "first_seen": "2026-11-05T08:49:56+02:00",
       "first_seen_week": "2026-W45",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8461,7 +8489,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-11-09T01:44:19+02:00",
       "first_seen_week": "2026-W46",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8530,7 +8558,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-11-13T18:27:12+02:00",
       "first_seen_week": "2026-W46",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8555,7 +8583,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-11-13T18:27:12+02:00",
       "first_seen_week": "2026-W46",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8580,7 +8608,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-11-13T18:27:12+02:00",
       "first_seen_week": "2026-W46",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8603,7 +8631,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-11-19T15:12:14+02:00",
       "first_seen_week": "2026-W47",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8628,7 +8656,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-11-24T02:53:32+02:00",
       "first_seen_week": "2026-W48",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8679,7 +8707,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-11-26T21:02:42+02:00",
       "first_seen_week": "2026-W48",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8700,7 +8728,7 @@
       "score_auto": 5.0,
       "first_seen": "2026-11-28T22:07:12+02:00",
       "first_seen_week": "2026-W48",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8743,7 +8771,7 @@
       "score_auto": 7.0,
       "first_seen": "2026-11-28T22:07:12+02:00",
       "first_seen_week": "2026-W48",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8788,7 +8816,7 @@
       "score_auto": 12.0,
       "first_seen": "2026-12-01T21:21:01+02:00",
       "first_seen_week": "2026-W49",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8833,7 +8861,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-02T18:09:31+02:00",
       "first_seen_week": "2026-W49",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8856,7 +8884,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-02T18:09:31+02:00",
       "first_seen_week": "2026-W49",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8879,7 +8907,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-02T18:09:31+02:00",
       "first_seen_week": "2026-W49",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8902,7 +8930,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-02T18:09:31+02:00",
       "first_seen_week": "2026-W49",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8927,7 +8955,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-03T20:12:34+02:00",
       "first_seen_week": "2026-W49",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8950,7 +8978,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-08T00:54:33+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8973,7 +9001,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-08T00:54:33+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -8982,8 +9010,8 @@
       "key": "prosperty:/listings/21561",
       "source": "Prosperty",
       "url": "https://theprosperty.com/listings/21561/",
-      "title": "Διαμέρισμα, 85 τ.μ., Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣ",
-      "address": "Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣ",
+      "title": "Διαμέρισμα, 85 τ.μ., Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+      "address": "Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
       "sqm": 68.0,
       "price": 110000.0,
       "transaction": "Sale",
@@ -9002,17 +9030,28 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-09T23:04:50+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "title",
+          "from": "Διαμέρισμα, 85 τ.μ., Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣ",
+          "to": "Διαμέρισμα, 85 τ.μ., Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
+        },
+        {
+          "field": "address",
+          "from": "Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣ",
+          "to": "Καλαμαριά 85 τ.μ. Ισόγειο 2 υ/δ 1 θέση πάρκινγκ ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
+        }
+      ]
     },
     "prosperty:/listings/21560": {
       "key": "prosperty:/listings/21560",
       "source": "Prosperty",
       "url": "https://theprosperty.com/listings/21560/",
-      "title": "Διαμέρισμα, 84 τ.μ., Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
-      "address": "Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+      "title": "Διαμέρισμα, 84 τ.μ., Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+      "address": "Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
       "sqm": 68.0,
       "price": 110000.0,
       "transaction": "Sale",
@@ -9031,17 +9070,28 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-09T23:04:50+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "title",
+          "from": "Διαμέρισμα, 84 τ.μ., Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+          "to": "Διαμέρισμα, 84 τ.μ., Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
+        },
+        {
+          "field": "address",
+          "from": "Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+          "to": "Καλαμαριά 84 τ.μ. 1ος όροφος 2 υ/δ ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
+        }
+      ]
     },
     "prosperty:/listings/21556": {
       "key": "prosperty:/listings/21556",
       "source": "Prosperty",
       "url": "https://theprosperty.com/listings/21556/",
-      "title": "Μεζονέτα, 171 τ.μ., Καλαμαριά 171 τ.μ. 4ος όροφος ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
-      "address": "Καλαμαριά 171 τ.μ. 4ος όροφος ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+      "title": "Μεζονέτα, 171 τ.μ., Καλαμαριά 171 τ.μ. 4ος όροφος ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+      "address": "Καλαμαριά 171 τ.μ. 4ος όροφος ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
       "sqm": 68.0,
       "price": 110000.0,
       "transaction": "Sale",
@@ -9060,10 +9110,21 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-09T23:04:50+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "title",
+          "from": "Μεζονέτα, 171 τ.μ., Καλαμαριά 171 τ.μ. 4ος όροφος ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+          "to": "Μεζονέτα, 171 τ.μ., Καλαμαριά 171 τ.μ. 4ος όροφος ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
+        },
+        {
+          "field": "address",
+          "from": "Καλαμαριά 171 τ.μ. 4ος όροφος ΝΕΑ ΠΡΟΣΘΗΚΗ ΥΠΟ ΚΑΤΑΣΚΕΥΗ",
+          "to": "Καλαμαριά 171 τ.μ. 4ος όροφος ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
+        }
+      ]
     },
     "prosperty:/listings/15323": {
       "key": "prosperty:/listings/15323",
@@ -9083,7 +9144,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-10T11:41:17+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9108,7 +9169,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9133,7 +9194,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9158,7 +9219,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9183,7 +9244,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9208,7 +9269,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9233,7 +9294,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9258,7 +9319,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9283,7 +9344,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9308,7 +9369,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9333,7 +9394,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9358,7 +9419,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9383,7 +9444,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9408,7 +9469,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9433,7 +9494,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9458,7 +9519,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9483,7 +9544,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9508,7 +9569,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9533,7 +9594,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9558,7 +9619,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9583,7 +9644,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9608,7 +9669,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9633,7 +9694,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9658,7 +9719,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9683,7 +9744,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9708,7 +9769,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9733,7 +9794,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9758,7 +9819,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9783,7 +9844,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9808,7 +9869,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9833,7 +9894,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9858,7 +9919,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9883,7 +9944,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9908,7 +9969,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9933,7 +9994,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9958,7 +10019,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -9983,7 +10044,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10008,7 +10069,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-11T22:56:36+02:00",
       "first_seen_week": "2026-W50",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10033,7 +10094,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10058,7 +10119,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10083,7 +10144,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10108,7 +10169,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10133,7 +10194,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10159,7 +10220,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10185,7 +10246,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10211,7 +10272,7 @@
       "score_auto": 2.0,
       "first_seen": "2026-12-15T07:12:41+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10237,7 +10298,7 @@
       "score_auto": 6.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10263,7 +10324,7 @@
       "score_auto": 6.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10289,7 +10350,7 @@
       "score_auto": 6.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10300,24 +10361,40 @@
       "url": "https://theprosperty.com/listings/18690/",
       "title": "Διαμέρισμα, 56 τ.μ., Κέντρο Θεσσαλονίκης 56 τ.μ. Ημιώροφος 1 υ/δ",
       "address": "Κέντρο Θεσσαλονίκης 56 τ.μ. Ημιώροφος 1 υ/δ",
-      "sqm": 51.0,
-      "price": 179000.0,
+      "sqm": 140.0,
+      "price": 130000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [
         "Ακίνητα EUROBANK"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki/?page=4",
-      "floor": "4ος όροφος",
+      "floor": "3ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 2.0,
+      "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 51.0,
+          "to": 140.0
+        },
+        {
+          "field": "price",
+          "from": 179000.0,
+          "to": 130000.0
+        },
+        {
+          "field": "floor",
+          "from": "4ος όροφος",
+          "to": "3ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/18170": {
       "key": "prosperty:/listings/18170",
@@ -10337,7 +10414,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10348,24 +10425,40 @@
       "url": "https://theprosperty.com/listings/18144/",
       "title": "Διαμέρισμα, 93 τ.μ., Τούμπα 93 τ.μ. 3ος όροφος 3 υ/δ",
       "address": "Τούμπα 93 τ.μ. 3ος όροφος 3 υ/δ",
-      "sqm": 51.0,
-      "price": 179000.0,
+      "sqm": 140.0,
+      "price": 130000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [
         "Ακίνητα EUROBANK"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki/?page=4",
-      "floor": "4ος όροφος",
+      "floor": "3ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 2.0,
+      "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 51.0,
+          "to": 140.0
+        },
+        {
+          "field": "price",
+          "from": 179000.0,
+          "to": 130000.0
+        },
+        {
+          "field": "floor",
+          "from": "4ος όροφος",
+          "to": "3ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/17361": {
       "key": "prosperty:/listings/17361",
@@ -10373,24 +10466,40 @@
       "url": "https://theprosperty.com/listings/17361/",
       "title": "Διαμέρισμα, 93 τ.μ., Σφαγεία - Ιχθυόσκαλα 93 τ.μ. 2ος όροφος 2 υ/δ",
       "address": "Σφαγεία - Ιχθυόσκαλα 93 τ.μ. 2ος όροφος 2 υ/δ",
-      "sqm": 51.0,
-      "price": 179000.0,
+      "sqm": 140.0,
+      "price": 130000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [
         "Ακίνητα EUROBANK"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki/?page=4",
-      "floor": "4ος όροφος",
+      "floor": "3ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 2.0,
+      "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 51.0,
+          "to": 140.0
+        },
+        {
+          "field": "price",
+          "from": 179000.0,
+          "to": 130000.0
+        },
+        {
+          "field": "floor",
+          "from": "4ος όροφος",
+          "to": "3ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/17346": {
       "key": "prosperty:/listings/17346",
@@ -10410,7 +10519,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10433,7 +10542,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10456,7 +10565,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10484,7 +10593,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10509,7 +10618,7 @@
       "score_auto": 37.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10534,7 +10643,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10559,7 +10668,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10584,7 +10693,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10613,7 +10722,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10642,7 +10751,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10671,7 +10780,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10696,7 +10805,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10721,7 +10830,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10744,7 +10853,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10767,7 +10876,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10792,7 +10901,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10815,7 +10924,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10840,7 +10949,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10865,7 +10974,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10888,7 +10997,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10913,7 +11022,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10938,7 +11047,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10963,7 +11072,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -10988,7 +11097,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11011,7 +11120,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11034,7 +11143,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11057,7 +11166,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11082,7 +11191,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11098,14 +11207,14 @@
       "transaction": "Sale",
       "type": "Οροφοδιαμέρισμα",
       "flags": [],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=4",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=3",
       "floor": "1ος όροφος",
       "bedrooms": 2,
       "parking": null,
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11128,7 +11237,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11151,7 +11260,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11174,7 +11283,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11197,7 +11306,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11220,7 +11329,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11243,7 +11352,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11266,7 +11375,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11277,24 +11386,35 @@
       "url": "https://theprosperty.com/listings/18828/",
       "title": "Διαμέρισμα, 55 τ.μ., Καλαμαριά 55 τ.μ. Ημιώροφος 2 υ/δ",
       "address": "Καλαμαριά 55 τ.μ. Ημιώροφος 2 υ/δ",
-      "sqm": 55.0,
-      "price": 118000.0,
+      "sqm": 69.0,
+      "price": 100000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [
-        "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
+        "Ακίνητα EUROBANK"
       ],
-      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
+      "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=4",
       "floor": "Ημιώροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 8.0,
+      "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 55.0,
+          "to": 69.0
+        },
+        {
+          "field": "price",
+          "from": 118000.0,
+          "to": 100000.0
+        }
+      ]
     },
     "prosperty:/listings/18827": {
       "key": "prosperty:/listings/18827",
@@ -11314,7 +11434,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11337,7 +11457,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11360,7 +11480,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11383,7 +11503,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11394,7 +11514,7 @@
       "url": "https://theprosperty.com/listings/18691/",
       "title": "Διαμέρισμα, 60 τ.μ., Αμπελόκηποι 60 τ.μ. 2ος όροφος 2 υ/δ",
       "address": "Αμπελόκηποι 60 τ.μ. 2ος όροφος 2 υ/δ",
-      "sqm": 55.0,
+      "sqm": 73.0,
       "price": 118000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
@@ -11402,16 +11522,27 @@
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
-      "floor": "Ημιώροφος",
+      "floor": "2ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 8.0,
+      "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 55.0,
+          "to": 73.0
+        },
+        {
+          "field": "floor",
+          "from": "Ημιώροφος",
+          "to": "2ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/18688": {
       "key": "prosperty:/listings/18688",
@@ -11431,7 +11562,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11454,7 +11585,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11477,7 +11608,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11500,7 +11631,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11523,7 +11654,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11546,7 +11677,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11569,7 +11700,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11592,7 +11723,7 @@
       "score_auto": 12.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11615,7 +11746,7 @@
       "score_auto": 12.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11638,7 +11769,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11649,7 +11780,7 @@
       "url": "https://theprosperty.com/listings/17617/",
       "title": "Διαμέρισμα, 71 τ.μ., Εχέδωρος 71 τ.μ. 3ος όροφος 2 υ/δ",
       "address": "Εχέδωρος 71 τ.μ. 3ος όροφος 2 υ/δ",
-      "sqm": 55.0,
+      "sqm": 73.0,
       "price": 118000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
@@ -11657,16 +11788,27 @@
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
-      "floor": "Ημιώροφος",
+      "floor": "2ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 8.0,
+      "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 55.0,
+          "to": 73.0
+        },
+        {
+          "field": "floor",
+          "from": "Ημιώροφος",
+          "to": "2ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/17616": {
       "key": "prosperty:/listings/17616",
@@ -11674,7 +11816,7 @@
       "url": "https://theprosperty.com/listings/17616/",
       "title": "Διαμέρισμα, 45 τ.μ., Εύοσμος 45 τ.μ. 2ος όροφος 2 υ/δ",
       "address": "Εύοσμος 45 τ.μ. 2ος όροφος 2 υ/δ",
-      "sqm": 55.0,
+      "sqm": 73.0,
       "price": 118000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
@@ -11682,16 +11824,27 @@
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
-      "floor": "Ημιώροφος",
+      "floor": "2ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 8.0,
+      "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 55.0,
+          "to": 73.0
+        },
+        {
+          "field": "floor",
+          "from": "Ημιώροφος",
+          "to": "2ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/17615": {
       "key": "prosperty:/listings/17615",
@@ -11699,7 +11852,7 @@
       "url": "https://theprosperty.com/listings/17615/",
       "title": "Διαμέρισμα, 112 τ.μ., Ελευθέριο-Κορδελιό 112 τ.μ. 2ος όροφος 2 υ/δ",
       "address": "Ελευθέριο-Κορδελιό 112 τ.μ. 2ος όροφος 2 υ/δ",
-      "sqm": 55.0,
+      "sqm": 73.0,
       "price": 118000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
@@ -11707,16 +11860,27 @@
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
-      "floor": "Ημιώροφος",
+      "floor": "2ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 8.0,
+      "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 55.0,
+          "to": 73.0
+        },
+        {
+          "field": "floor",
+          "from": "Ημιώροφος",
+          "to": "2ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/17611": {
       "key": "prosperty:/listings/17611",
@@ -11736,7 +11900,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11747,7 +11911,7 @@
       "url": "https://theprosperty.com/listings/17488/",
       "title": "Μεζονέτα, 87 τ.μ., Πανόραμα 87 τ.μ. Ισόγειο 2 υ/δ",
       "address": "Πανόραμα 87 τ.μ. Ισόγειο 2 υ/δ",
-      "sqm": 55.0,
+      "sqm": 73.0,
       "price": 118000.0,
       "transaction": "Sale",
       "type": "Μεζονέτα",
@@ -11755,16 +11919,27 @@
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
-      "floor": "Ημιώροφος",
+      "floor": "2ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 8.0,
+      "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 55.0,
+          "to": 73.0
+        },
+        {
+          "field": "floor",
+          "from": "Ημιώροφος",
+          "to": "2ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/17487": {
       "key": "prosperty:/listings/17487",
@@ -11772,7 +11947,7 @@
       "url": "https://theprosperty.com/listings/17487/",
       "title": "Διαμέρισμα, 58 τ.μ., Ευκαρπία 58 τ.μ. Ισόγειο 2 υ/δ",
       "address": "Ευκαρπία 58 τ.μ. Ισόγειο 2 υ/δ",
-      "sqm": 55.0,
+      "sqm": 73.0,
       "price": 118000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
@@ -11780,16 +11955,27 @@
         "ΥΠΟ ΚΑΤΑΣΚΕΥΗ"
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=5",
-      "floor": "Ημιώροφος",
+      "floor": "2ος όροφος",
       "bedrooms": 2,
       "parking": 1,
-      "score_auto": 8.0,
+      "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 55.0,
+          "to": 73.0
+        },
+        {
+          "field": "floor",
+          "from": "Ημιώροφος",
+          "to": "2ος όροφος"
+        }
+      ]
     },
     "prosperty:/listings/17481": {
       "key": "prosperty:/listings/17481",
@@ -11809,7 +11995,7 @@
       "score_auto": 37.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11832,7 +12018,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11855,7 +12041,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11878,7 +12064,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11889,8 +12075,8 @@
       "url": "https://theprosperty.com/listings/17355/",
       "title": "Μονοκατοικία, 389 τ.μ., Χορτιάτης 389 τ.μ. 1ος όροφος 6 υ/δ 2 θέσεις πάρκινγκ",
       "address": "Χορτιάτης 389 τ.μ. 1ος όροφος 6 υ/δ 2 θέσεις πάρκινγκ",
-      "sqm": 204.0,
-      "price": 215000.0,
+      "sqm": 231.0,
+      "price": 380000.0,
       "transaction": "Sale",
       "type": "Μονοκατοικία",
       "flags": [
@@ -11898,15 +12084,31 @@
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=6",
       "floor": "Ισόγειο",
-      "bedrooms": 4,
+      "bedrooms": 5,
       "parking": 1,
-      "score_auto": 30.0,
+      "score_auto": 18.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 204.0,
+          "to": 231.0
+        },
+        {
+          "field": "price",
+          "from": 215000.0,
+          "to": 380000.0
+        },
+        {
+          "field": "bedrooms",
+          "from": 4,
+          "to": 5
+        }
+      ]
     },
     "prosperty:/listings/17345": {
       "key": "prosperty:/listings/17345",
@@ -11926,7 +12128,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11949,7 +12151,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11972,7 +12174,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -11983,8 +12185,8 @@
       "url": "https://theprosperty.com/listings/16203/",
       "title": "Μεζονέτα, 132 τ.μ., Ωραιόκαστρο 132 τ.μ. Ημιώροφος 3 υ/δ",
       "address": "Ωραιόκαστρο 132 τ.μ. Ημιώροφος 3 υ/δ",
-      "sqm": 204.0,
-      "price": 215000.0,
+      "sqm": 231.0,
+      "price": 380000.0,
       "transaction": "Sale",
       "type": "Μεζονέτα",
       "flags": [
@@ -11992,15 +12194,31 @@
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=6",
       "floor": "Ισόγειο",
-      "bedrooms": 4,
+      "bedrooms": 5,
       "parking": 1,
-      "score_auto": 30.0,
+      "score_auto": 18.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 204.0,
+          "to": 231.0
+        },
+        {
+          "field": "price",
+          "from": 215000.0,
+          "to": 380000.0
+        },
+        {
+          "field": "bedrooms",
+          "from": 4,
+          "to": 5
+        }
+      ]
     },
     "prosperty:/listings/16200": {
       "key": "prosperty:/listings/16200",
@@ -12008,8 +12226,8 @@
       "url": "https://theprosperty.com/listings/16200/",
       "title": "Διαμέρισμα, 50 τ.μ., Σταυρούπολη 50 τ.μ. 1ος όροφος 2 υ/δ",
       "address": "Σταυρούπολη 50 τ.μ. 1ος όροφος 2 υ/δ",
-      "sqm": 204.0,
-      "price": 215000.0,
+      "sqm": 231.0,
+      "price": 380000.0,
       "transaction": "Sale",
       "type": "Διαμέρισμα",
       "flags": [
@@ -12017,15 +12235,31 @@
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=6",
       "floor": "Ισόγειο",
-      "bedrooms": 4,
+      "bedrooms": 5,
       "parking": 1,
-      "score_auto": 30.0,
+      "score_auto": 18.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 204.0,
+          "to": 231.0
+        },
+        {
+          "field": "price",
+          "from": 215000.0,
+          "to": 380000.0
+        },
+        {
+          "field": "bedrooms",
+          "from": 4,
+          "to": 5
+        }
+      ]
     },
     "prosperty:/listings/16197": {
       "key": "prosperty:/listings/16197",
@@ -12033,8 +12267,8 @@
       "url": "https://theprosperty.com/listings/16197/",
       "title": "Μεζονέτα, 166 τ.μ., Επανομή 166 τ.μ. Ισόγειο 4 υ/δ",
       "address": "Επανομή 166 τ.μ. Ισόγειο 4 υ/δ",
-      "sqm": 204.0,
-      "price": 215000.0,
+      "sqm": 231.0,
+      "price": 380000.0,
       "transaction": "Sale",
       "type": "Μεζονέτα",
       "flags": [
@@ -12042,15 +12276,31 @@
       ],
       "source_page": "https://theprosperty.com/pwliseis-katoikiwn/thessaloniki-proastia/?page=6",
       "floor": "Ισόγειο",
-      "bedrooms": 4,
+      "bedrooms": 5,
       "parking": 1,
-      "score_auto": 30.0,
+      "score_auto": 18.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
-      "status": "ACTIVE",
-      "changes": []
+      "status": "CHANGE",
+      "changes": [
+        {
+          "field": "sqm",
+          "from": 204.0,
+          "to": 231.0
+        },
+        {
+          "field": "price",
+          "from": 215000.0,
+          "to": 380000.0
+        },
+        {
+          "field": "bedrooms",
+          "from": 4,
+          "to": 5
+        }
+      ]
     },
     "prosperty:/listings/16069": {
       "key": "prosperty:/listings/16069",
@@ -12070,7 +12320,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12093,7 +12343,7 @@
       "score_auto": 14.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12116,7 +12366,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12139,7 +12389,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12162,7 +12412,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12185,7 +12435,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12208,7 +12458,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12231,7 +12481,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12254,7 +12504,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12277,7 +12527,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12300,7 +12550,7 @@
       "score_auto": 26.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12323,7 +12573,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12346,7 +12596,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12369,7 +12619,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12392,7 +12642,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12415,7 +12665,7 @@
       "score_auto": 30.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12438,7 +12688,7 @@
       "score_auto": 18.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12461,7 +12711,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12484,7 +12734,7 @@
       "score_auto": 24.0,
       "first_seen": "2026-12-16T03:14:52+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12507,7 +12757,7 @@
       "score_auto": 42.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12530,7 +12780,7 @@
       "score_auto": 37.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12553,7 +12803,7 @@
       "score_auto": 40.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12576,7 +12826,7 @@
       "score_auto": 25.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12599,7 +12849,7 @@
       "score_auto": 42.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12622,7 +12872,7 @@
       "score_auto": 40.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12645,7 +12895,7 @@
       "score_auto": 40.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12666,7 +12916,7 @@
       "score_auto": 8.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12687,7 +12937,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12708,7 +12958,7 @@
       "score_auto": 37.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12729,7 +12979,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12750,7 +13000,7 @@
       "score_auto": 20.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12771,7 +13021,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12792,7 +13042,7 @@
       "score_auto": 32.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12813,7 +13063,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12834,7 +13084,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12855,7 +13105,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12876,7 +13126,7 @@
       "score_auto": 35.0,
       "first_seen": "2026-12-16T13:02:38+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12911,7 +13161,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -12962,7 +13212,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13009,7 +13259,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13057,7 +13307,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13104,7 +13354,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13154,7 +13404,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13201,7 +13451,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13250,7 +13500,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13297,7 +13547,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13344,7 +13594,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13392,7 +13642,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13439,7 +13689,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13487,7 +13737,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13535,7 +13785,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13582,7 +13832,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13630,7 +13880,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13677,7 +13927,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13727,7 +13977,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13774,7 +14024,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13816,7 +14066,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13864,7 +14114,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13912,7 +14162,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -13960,7 +14210,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14011,7 +14261,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14058,7 +14308,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14106,7 +14356,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14153,7 +14403,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14203,7 +14453,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14250,7 +14500,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14301,7 +14551,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14348,7 +14598,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14395,7 +14645,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14446,7 +14696,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14493,7 +14743,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14541,7 +14791,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14588,7 +14838,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14636,7 +14886,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14683,7 +14933,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14734,7 +14984,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14781,7 +15031,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14829,7 +15079,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14880,7 +15130,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14930,7 +15180,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -14978,7 +15228,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15028,7 +15278,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15075,7 +15325,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15123,7 +15373,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15174,7 +15424,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15221,7 +15471,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15269,7 +15519,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15318,7 +15568,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15369,7 +15619,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15416,7 +15666,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15466,7 +15716,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15513,7 +15763,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15561,7 +15811,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15611,7 +15861,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15658,7 +15908,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15708,7 +15958,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15758,7 +16008,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15805,7 +16055,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15853,7 +16103,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15904,7 +16154,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -15951,7 +16201,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16002,7 +16252,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16049,7 +16299,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16084,7 +16334,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16137,7 +16387,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16190,7 +16440,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16243,7 +16493,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16296,7 +16546,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16356,7 +16606,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16409,7 +16659,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16469,7 +16719,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16522,7 +16772,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16582,7 +16832,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16635,7 +16885,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16688,7 +16938,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16748,7 +16998,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16801,7 +17051,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16854,7 +17104,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16914,7 +17164,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -16974,7 +17224,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17027,7 +17277,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17080,7 +17330,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17133,7 +17383,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17199,7 +17449,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17252,7 +17502,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17306,7 +17556,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17353,7 +17603,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17407,7 +17657,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17461,7 +17711,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17515,7 +17765,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17569,7 +17819,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17623,7 +17873,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17658,7 +17908,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17718,7 +17968,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17771,7 +18021,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17824,7 +18074,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17877,7 +18127,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17937,7 +18187,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -17990,7 +18240,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18050,7 +18300,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18103,7 +18353,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18156,7 +18406,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18209,7 +18459,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18262,7 +18512,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18322,7 +18572,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18375,7 +18625,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18428,7 +18678,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18481,7 +18731,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18541,7 +18791,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18594,7 +18844,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18647,7 +18897,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18707,7 +18957,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18773,7 +19023,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18833,7 +19083,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18911,7 +19161,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -18985,7 +19235,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19038,7 +19288,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19109,7 +19359,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19169,7 +19419,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19241,7 +19491,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19289,7 +19539,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19337,7 +19587,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19385,7 +19635,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19433,7 +19683,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19505,7 +19755,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19559,7 +19809,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19637,7 +19887,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19711,7 +19961,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19769,7 +20019,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19841,7 +20091,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19915,7 +20165,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -19996,7 +20246,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20054,7 +20304,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20104,7 +20354,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20152,7 +20402,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20232,7 +20482,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20280,7 +20530,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20328,7 +20578,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20376,7 +20626,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20457,7 +20707,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20507,7 +20757,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20557,7 +20807,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20605,7 +20855,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20699,7 +20949,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20781,7 +21031,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20816,7 +21066,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20851,7 +21101,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20886,7 +21136,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20921,7 +21171,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20956,7 +21206,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -20991,7 +21241,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21026,7 +21276,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21061,7 +21311,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21121,7 +21371,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21201,7 +21451,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21249,7 +21499,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21321,7 +21571,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21369,7 +21619,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21429,7 +21679,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21477,7 +21727,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21551,7 +21801,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21604,7 +21854,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21676,7 +21926,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21726,7 +21976,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21774,7 +22024,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21830,7 +22080,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21865,7 +22115,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21900,7 +22150,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -21935,7 +22185,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22013,7 +22263,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22091,7 +22341,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22169,7 +22419,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22232,7 +22482,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22293,7 +22543,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22355,7 +22605,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22411,7 +22661,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22466,7 +22716,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22520,7 +22770,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22574,7 +22824,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22629,7 +22879,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22685,7 +22935,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22746,7 +22996,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22806,7 +23056,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22866,7 +23116,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22914,7 +23164,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -22962,7 +23212,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23010,7 +23260,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23061,7 +23311,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23109,7 +23359,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23152,7 +23402,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23187,7 +23437,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23292,7 +23542,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23327,7 +23577,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23370,7 +23620,7 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
@@ -23406,28 +23656,28 @@
       "score_auto": 0.0,
       "first_seen": "2026-12-16T13:39:15+02:00",
       "first_seen_week": "2026-W51",
-      "last_seen": "2026-12-17T12:35:41+02:00",
+      "last_seen": "2026-12-17T21:44:46+02:00",
       "active": true,
       "status": "ACTIVE",
       "changes": []
     }
   },
-  "updated_at": "2026-12-17T12:35:41+02:00",
+  "updated_at": "2026-12-17T21:44:46+02:00",
   "source_status": {
     "eAuction24": {
-      "last_success_at": "2026-12-17T12:35:41+02:00",
+      "last_success_at": "2026-12-17T21:44:46+02:00",
       "last_success_count": 6
     },
     "Prosperty": {
-      "last_success_at": "2026-12-17T12:35:41+02:00",
-      "last_success_count": 336
+      "last_success_at": "2026-12-17T21:44:46+02:00",
+      "last_success_count": 333
     },
     "Delfi": {
-      "last_success_at": "2026-12-17T12:35:41+02:00",
+      "last_success_at": "2026-12-17T21:44:46+02:00",
       "last_success_count": 18
     },
     "AADE": {
-      "last_success_at": "2026-12-17T12:35:41+02:00",
+      "last_success_at": "2026-12-17T21:44:46+02:00",
       "last_success_count": 198
     }
   }
