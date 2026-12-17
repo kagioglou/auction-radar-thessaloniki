@@ -283,7 +283,6 @@
       <button class="tab" data-panel="yield-panel" data-route="apodosi" aria-selected="false">Απόδοση μίσθωσης</button>
       <button class="tab" data-panel="resale-panel" data-route="metapolisi" aria-selected="false">Μεταπώληση</button>
       <button class="tab" data-panel="ch-panel" data-route="katataxi" aria-selected="false">C&amp;H Κατάταξη · 2 σενάρια</button>
-      <button class="tab" data-panel="landea-panel" data-route="landea" aria-selected="false">Landea</button>
       <button class="tab" data-panel="weekly-panel" data-route="istoriko" aria-selected="false">Ιστορικό · Εβδομαδιαίο αρχείο</button>
     </nav>
 
@@ -381,15 +380,6 @@
         <div class="table-scroll"><table><thead><tr><th>Score</th><th>Στρατηγική</th><th>Πηγή</th><th>Ακίνητο</th><th class="num">Τιμή</th><th class="num">Κόστος</th><th class="num">Κέρδος άμεσης</th><th class="num">ROI άμεσης</th><th class="num">Έσοδα 3ετίας</th><th class="num">Κέρδος 3ετίας</th><th class="num">ROI 3ετίας</th><th class="num">€/τ.μ.</th></tr></thead><tbody id="ch-body"><tr><td colspan="12">Φόρτωση…</td></tr></tbody></table></div>
         <aside class="detail empty" id="ch-detail" style="background:var(--panel);border-radius:12px">Επίλεξε ακίνητο για να συμπληρώσεις εκτιμώμενη αξία πώλησης, ενοίκιο, ανακαίνιση, λοιπά έξοδα και στόχο προσφοράς.</aside>
       </div>
-    </section>
-
-    <section class="panel" id="landea-panel">
-      <div class="panel-head">
-        <div><h2>Landea — πλειστηριασμοί ν. Θεσσαλονίκης</h2><p>Η σελίδα του Landea μέσα στο Radar. Η αναζήτηση, τα φίλτρα και οι αγγελίες είναι του Landea.</p></div>
-        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button type="button" class="home-btn" data-home>⌂ Αρχική</button><a class="source-link-pill" href="https://www.landea.gr/dir-cat/nomos-thessalonikis" target="_blank" rel="noopener">Άνοιγμα σε νέα καρτέλα ↗</a></div>
-      </div>
-      <iframe id="landea-frame" title="Landea" data-src="https://www.landea.gr/dir-cat/nomos-thessalonikis" style="width:100%;height:80vh;min-height:600px;border:1px solid var(--line);border-radius:12px;background:#fff" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      <p class="muted" style="font-size:12px">Αν το πλαίσιο μείνει κενό, το Landea δεν επιτρέπει να εμφανίζεται μέσα σε άλλη σελίδα· χρησιμοποίησε το «Άνοιγμα σε νέα καρτέλα».</p>
     </section>
 
     <section class="panel" id="weekly-panel">
@@ -492,7 +482,7 @@ function renderLive(){
    // Link only: Landea's terms forbid automated collection of its listings.
    {name:'Landea',url:'https://www.landea.gr/dir-cat/nomos-thessalonikis',note:'πλειστηριασμοί ν. Θεσσαλονίκης',linkOnly:true}
  ];
- $('source-links-row').innerHTML=links.map(x=>x.linkOnly?`<span class="source-link-pill"><a href="#landea" style="color:inherit;text-decoration:none"><strong>${esc(x.name)}</strong> · ${esc(x.note)}</a> <a href="${esc(x.url)}" target="_blank" rel="noopener" title="Νέα καρτέλα">↗</a></span>`:`<span class="source-link-pill"><button type="button" data-go="${esc(x.name)}" style="all:unset;cursor:pointer"><strong>${esc(x.name)}</strong> · ${esc(x.note)}</button> <a href="${esc(x.url)}" target="_blank" rel="noopener" title="Επίσημη σελίδα (νέα καρτέλα)" aria-label="Επίσημη σελίδα ${esc(x.name)}">↗</a></span>`).join('');
+ $('source-links-row').innerHTML=links.map(x=>x.linkOnly?`<a class="source-link-pill" href="${esc(x.url)}" target="_blank" rel="noopener" title="Ανοίγει το ${esc(x.name)} σε νέα καρτέλα"><strong>${esc(x.name)}</strong> · ${esc(x.note)} ↗</a>`:`<span class="source-link-pill"><button type="button" data-go="${esc(x.name)}" style="all:unset;cursor:pointer"><strong>${esc(x.name)}</strong> · ${esc(x.note)}</button> <a href="${esc(x.url)}" target="_blank" rel="noopener" title="Επίσημη σελίδα (νέα καρτέλα)" aria-label="Επίσημη σελίδα ${esc(x.name)}">↗</a></span>`).join('');
  const rows=filteredLive();
  const selected=$('live-source-filter').value;
  const sourceUrl={
@@ -778,7 +768,6 @@ async function load(fromWatch){
 // In-app navigation: every section has its own #address, so the browser Back
 // button and bookmarks work and nothing opens in a new tab.
 function showPanel(b){
- if(b.dataset.panel==='landea-panel'){ const f=$('landea-frame'); if(f && !f.getAttribute('src')) f.setAttribute('src',f.dataset.src); }
  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===b.dataset.panel));
  if(maps[b.dataset.panel?.replace('-panel','')]) setTimeout(()=>maps[b.dataset.panel.replace('-panel','')].map.invalidateSize(),100);
