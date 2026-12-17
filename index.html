@@ -274,7 +274,7 @@
         <div class="muted">Με αποθηκευμένο κλειδί (δικαιώματα Actions: Read and write), κάθε άνοιγμα ή ανανέωση της σελίδας ξεκινά νέα συλλογή από όλες τις πηγές, αν τα δεδομένα είναι παλαιότερα από 15 λεπτά. Η συλλογή διαρκεί 3–4 λεπτά και η σελίδα ενημερώνεται μόνη της. Το κλειδί μένει μόνο σε αυτόν τον browser.</div>
       </details>
       <div class="source-links-row" id="source-links-row" aria-label="Εξωτερικές πηγές"></div>
-      <div class="source-links-row" style="margin-top:-4px;margin-bottom:12px"><span class="status-chip2 ok"><strong>4 αυτόματες πηγές + 1 σύνδεσμος:</strong> eAuction24 · Prosperty · Delfi · ΑΑΔΕ | iAuction Marketplace (σύνδεσμος)</span></div>
+      <div class="source-links-row" style="margin-top:-4px;margin-bottom:12px"><span class="status-chip2 ok"><strong>4 αυτόματες πηγές + 2 σύνδεσμοι:</strong> eAuction24 · Prosperty · Delfi · ΑΑΔΕ | iAuction Marketplace · Landea (σύνδεσμοι)</span></div>
     </section>
 
     <nav class="tabs" aria-label="Ενότητες">
@@ -478,9 +478,11 @@ function renderLive(){
    {name:'iAuction Marketplace',url:'https://marketplace.iauction.gr/el/all/all/auction/?sort_by=weight.desc&zoom=7&page=1',note:'marketplace'},
    {name:'Prosperty',url:'https://theprosperty.com/pwliseis-katoikiwn/',note:'πωλήσεις κατοικιών'},
    {name:'Delfi Properties',url:'https://delfiproperties.gr/en',note:'πωλήσεις / auctions'},
-   {name:'ΑΑΔΕ',url:'https://www.aade.gr/exypiretisi-enimerosi/dimoprasies',note:'δημοπρασίες οχημάτων / υλικών'}
+   {name:'ΑΑΔΕ',url:'https://www.aade.gr/exypiretisi-enimerosi/dimoprasies',note:'δημοπρασίες οχημάτων / υλικών'},
+   // Link only: Landea's terms forbid automated collection of its listings.
+   {name:'Landea',url:'https://www.landea.gr/dir-cat/nomos-thessalonikis',note:'πλειστηριασμοί ν. Θεσσαλονίκης',linkOnly:true}
  ];
- $('source-links-row').innerHTML=links.map(x=>`<span class="source-link-pill"><button type="button" data-go="${esc(x.name)}" style="all:unset;cursor:pointer"><strong>${esc(x.name)}</strong> · ${esc(x.note)}</button> <a href="${esc(x.url)}" target="_blank" rel="noopener" title="Επίσημη σελίδα (νέα καρτέλα)" aria-label="Επίσημη σελίδα ${esc(x.name)}">↗</a></span>`).join('');
+ $('source-links-row').innerHTML=links.map(x=>x.linkOnly?`<a class="source-link-pill" href="${esc(x.url)}" target="_blank" rel="noopener" title="Ανοίγει το ${esc(x.name)} σε νέα καρτέλα"><strong>${esc(x.name)}</strong> · ${esc(x.note)} ↗</a>`:`<span class="source-link-pill"><button type="button" data-go="${esc(x.name)}" style="all:unset;cursor:pointer"><strong>${esc(x.name)}</strong> · ${esc(x.note)}</button> <a href="${esc(x.url)}" target="_blank" rel="noopener" title="Επίσημη σελίδα (νέα καρτέλα)" aria-label="Επίσημη σελίδα ${esc(x.name)}">↗</a></span>`).join('');
  const rows=filteredLive();
  const selected=$('live-source-filter').value;
  const sourceUrl={

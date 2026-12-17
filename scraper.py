@@ -63,6 +63,8 @@ SOURCE_LINKS = [
     {"name": "iAuction Marketplace", "url": "https://marketplace.iauction.gr/el/all/all/auction/?sort_by=weight.desc&zoom=7&page=1"},
     {"name": "Prosperty", "url": "https://theprosperty.com/pwliseis-katoikiwn/"},
     {"name": "Delfi Properties", "url": "https://delfiproperties.gr/en"},
+    # Link only: Landea's terms forbid automated extraction of its listings.
+    {"name": "Landea", "url": "https://www.landea.gr/dir-cat/nomos-thessalonikis"},
 ]
 
 # English catalogue only: the Greek pages list the same properties (same DP codes).
